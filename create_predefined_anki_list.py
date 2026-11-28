@@ -9,19 +9,19 @@ verbs = """
 ⊙Wir sein glücklich.;Wir sind glücklich.;sein Indikativ_Präsens wir Present
 ⊙Ihr sein bereit.;Ihr seid bereit.;sein Indikativ_Präsens ihr Present
 ⊙Sie sein Ärzte.;Sie sind Ärzte.;sein Indikativ_Präsens sie Present
-Sie ___ schon da. (Perfekt: sein);Sie ist schon da gewesen.;sein Indikativ_Perfekt er/sie/es Present_Perfect
+Sie ___ schon da ___. (Perfekt: sein);Sie ist schon da gewesen.;sein Indikativ_Perfekt er/sie/es Present_Perfect
 ←Ich sein gestern im Park.;Ich war gestern im Park.;sein Indikativ_Präteritum ich Simple_Past
 ←Du sein vor einer Stunde hier.;Du warst vor einer Stunde hier.;sein Indikativ_Präteritum du Simple_Past
 ←Er sein letzte Woche krank.;Er war letzte Woche krank.;sein Indikativ_Präteritum er/sie/es Simple_Past
 ←Wir sein in der Vergangenheit glücklich.;Wir waren in der Vergangenheit glücklich.;sein Indikativ_Präteritum wir Simple_Past
 ←Ihr sein gestern Abend bereit.;Ihr wart gestern Abend bereit.;sein Indikativ_Präteritum ihr Simple_Past
 ←Sie sein früher Ärzte.;Sie waren früher Ärzte.;sein Indikativ_Präteritum sie Simple_Past
-Was wäre, wenn ich du sein?;Was wäre, wenn ich du wäre?;sein Konjunktiv_II ich Subjunctive_II
-Was wäre, wenn du ich sein?;Was wäre, wenn du ich wärest?;sein Konjunktiv_II du Subjunctive_II
-Was wäre, wenn er hier sein?;Was wäre, wenn er hier wäre?;sein Konjunktiv_II er/sie/es Subjunctive_II
-Was wäre, wenn wir glücklich sein?;Was wäre, wenn wir glücklich wären?;sein Konjunktiv_II wir Subjunctive_II
-Was wäre, wenn ihr bereit sein?;Was wäre, wenn ihr bereit wäret?;sein Konjunktiv_II ihr Subjunctive_II
-Was wäre, wenn Sie Ärzte sein?;Was wäre, wenn Sie Ärzte wären?;sein Konjunktiv_II sie Subjunctive_II
+Was würdest du tun, wenn ich du sein?;Was würdest du tun, wenn ich du wäre?;sein Konjunktiv_II ich Subjunctive_II
+Was würdest du tun, wenn du ich sein?;Was würdest du tun, wenn du ich wärest?;sein Konjunktiv_II du Subjunctive_II
+Was würdest du tun, wenn er hier sein?;Was würdest du tun, wenn er hier wäre?;sein Konjunktiv_II er/sie/es Subjunctive_II
+Was würdest du tun, wenn wir glücklich sein?;Was würdest du tun, wenn wir glücklich wären?;sein Konjunktiv_II wir Subjunctive_II
+Was würdest du tun, wenn ihr bereit sein?;Was würdest du tun, wenn ihr bereit wäret?;sein Konjunktiv_II ihr Subjunctive_II
+Was würdest du tun, wenn Sie Ärzte sein?;Was würdest du tun, wenn Sie Ärzte wären?;sein Konjunktiv_II sie Subjunctive_II
 Sein glücklich!;Sei glücklich!;sein Imperativ du Imperative
 
 ⊙Ich haben einen Hund.;Ich habe einen Hund.;haben Indikativ_Präsens ich Present
@@ -51,7 +51,7 @@ Haben Geduld!;Hab Geduld!;haben Imperativ du Imperative
 ⊙Wir werden alt.;Wir werden alt.;werden Indikativ_Präsens wir Present
 ⊙Ihr werden besser.;Ihr werdet besser.;werden Indikativ_Präsens ihr Present
 ⊙Sie werden reich.;Sie werden reich.;werden Indikativ_Präsens sie Present
-Sie ___ Ärztin. (Perfekt: werden);Sie ist Ärztin geworden.;werden Indikativ_Perfekt er/sie/es Present_Perfect
+Sie ___ Ärztin ___. (Perfekt: werden);Sie ist Ärztin geworden.;werden Indikativ_Perfekt er/sie/es Present_Perfect
 ←Ich werden gestern Vater.;Ich wurde gestern Vater.;werden Indikativ_Präteritum ich Simple_Past
 ←Du werden vor einer Woche schneller.;Du wurdest vor einer Woche schneller.;werden Indikativ_Präteritum du Simple_Past
 ←Er werden gestern Abend müde.;Er wurde gestern Abend müde.;werden Indikativ_Präteritum er/sie/es Simple_Past
@@ -72,7 +72,7 @@ Werden besser!;Werde besser!;werden Imperativ du Imperative
 ⊙Wir dürfen jetzt gehen.;Wir dürfen jetzt gehen.;dürfen Indikativ_Präsens wir Present
 ⊙Ihr dürfen das Auto benutzen.;Ihr dürft das Auto benutzen.;dürfen Indikativ_Präsens ihr Present
 ⊙Sie dürfen die Einrichtungen nutzen.;Sie dürfen die Einrichtungen nutzen.;dürfen Indikativ_Präsens sie Present
-Sie ___ ins Kino gehen. (Perfekt: dürfen);Sie hat ins Kino gehen dürfen.;dürfen Indikativ_Perfekt er/sie/es Present_Perfect
+Sie ___ ins Kino gehen ___. (Perfekt: dürfen);Sie hat ins Kino gehen dürfen.;dürfen Indikativ_Perfekt er/sie/es Present_Perfect
 ←Ich dürfen gestern allein nach Hause gehen.;Ich durfte gestern allein nach Hause gehen.;dürfen Indikativ_Präteritum ich Simple_Past
 ←Du dürfen ohne Erlaubnis ausgehen.;Du durftest ohne Erlaubnis ausgehen.;dürfen Indikativ_Präteritum du Simple_Past
 ←Er dürfen das Spiel nicht sehen.;Er durfte das Spiel nicht sehen.;dürfen Indikativ_Präteritum er/sie/es Simple_Past
@@ -92,7 +92,7 @@ Was wäre, wenn sie kommen dürfen?;Was wäre, wenn sie kommen dürften?;dürfen
 ⊙Wir müssen jetzt gehen.;Wir müssen jetzt gehen.;müssen Indikativ_Präsens wir Present
 ⊙Ihr müssen mehr Sport treiben.;Ihr müsst mehr Sport treiben.;müssen Indikativ_Präsens ihr Present
 ⊙Sie müssen pünktlich sein.;Sie müssen pünktlich sein.;müssen Indikativ_Präsens sie Present
-Sie ___ die Aufgabe erledigen. (Perfekt: müssen);Sie hat die Aufgabe erledigen müssen.;müssen Indikativ_Perfekt er/sie/es Present_Perfect
+Sie ___ die Aufgabe erledigen ___. (Perfekt: müssen);Sie hat die Aufgabe erledigen müssen.;müssen Indikativ_Perfekt er/sie/es Present_Perfect
 ←Ich müssen früh schlafen gehen.;Ich musste früh schlafen gehen.;müssen Indikativ_Präteritum ich Simple_Past
 ←Du müssen deine Hausaufgaben machen.;Du musstest deine Hausaufgaben machen.;müssen Indikativ_Präteritum du Simple_Past
 ←Er müssen zum Arzt gehen.;Er musste zum Arzt gehen.;müssen Indikativ_Präteritum er/sie/es Simple_Past
@@ -112,7 +112,7 @@ Was wäre, wenn sie die Wahrheit sagen müssen?;Was wäre, wenn sie die Wahrheit
 ⊙Wir können das Problem lösen.;Wir können das Problem lösen.;können Indikativ_Präsens wir Present
 ⊙Ihr können uns helfen.;Ihr könnt uns helfen.;können Indikativ_Präsens ihr Present
 ⊙Sie können uns helfen.;Sie können uns helfen.;können Indikativ_Präsens sie Present
-Er ___ Klavier spielen. (Perfekt: können);Er hat Klavier spielen können.;können Indikativ_Perfekt er/sie/es Present_Perfect
+Er ___ Klavier spielen ___. (Perfekt: können);Er hat Klavier spielen können.;können Indikativ_Perfekt er/sie/es Present_Perfect
 ←Ich können schwimmen lernen.;Ich konnte schwimmen lernen.;können Indikativ_Präteritum ich Simple_Past
 ←Du können das Rätsel lösen.;Du konntest das Rätsel lösen.;können Indikativ_Präteritum du Simple_Past
 ←Er können den Berg besteigen.;Er konnte den Berg besteigen.;können Indikativ_Präteritum er/sie/es Simple_Past
@@ -132,7 +132,7 @@ Was wäre, wenn sie es ändern können?;Was wäre, wenn sie es ändern könnten?
 ⊙Wir sollen gesünder essen.;Wir sollen gesünder essen.;sollen Indikativ_Präsens wir Present
 ⊙Ihr sollen mehr Sport treiben.;Ihr sollt mehr Sport treiben.;sollen Indikativ_Präsens ihr Present
 ⊙Sie sollen pünktlich sein.;Sie sollen pünktlich sein.;sollen Indikativ_Präsens sie Present
-Er ___ den Bericht schreiben. (Perfekt: sollen);Er hat den Bericht schreiben sollen.;sollen Indikativ_Perfekt er/sie/es Present_Perfect
+Er ___ den Bericht schreiben ___. (Perfekt: sollen);Er hat den Bericht schreiben sollen.;sollen Indikativ_Perfekt er/sie/es Present_Perfect
 ←Ich sollen früher ankommen.;Ich sollte früher ankommen.;sollen Indikativ_Präteritum ich Simple_Past
 ←Du sollen mir helfen.;Du solltest mir helfen.;sollen Indikativ_Präteritum du Simple_Past
 ←Er sollen das Buch lesen.;Er sollte das Buch lesen.;sollen Indikativ_Präteritum er/sie/es Simple_Past
@@ -152,7 +152,7 @@ Was wäre, wenn sie entscheiden sollen?;Was wäre, wenn sie entscheiden sollten?
 ⊙Wir wollen verreisen.;Wir wollen verreisen.;wollen Indikativ_Präsens wir Present
 ⊙Ihr wollen das Spiel gewinnen.;Ihr wollt das Spiel gewinnen.;wollen Indikativ_Präsens ihr Present
 ⊙Sie wollen die Welt sehen.;Sie wollen die Welt sehen.;wollen Indikativ_Präsens sie Present
-Sie ___ reisen. (Perfekt: wollen);Sie hat reisen wollen.;wollen Indikativ_Perfekt er/sie/es Present_Perfect
+Sie ___ reisen ___. (Perfekt: wollen);Sie hat reisen wollen.;wollen Indikativ_Perfekt er/sie/es Present_Perfect
 ←Ich wollen ein Eis essen.;Ich wollte ein Eis essen.;wollen Indikativ_Präteritum ich Simple_Past
 ←Du wollen ins Kino gehen.;Du wolltest ins Kino gehen.;wollen Indikativ_Präteritum du Simple_Past
 ←Er wollen ein Auto kaufen.;Er wollte ein Auto kaufen.;wollen Indikativ_Präteritum er/sie/es Simple_Past
@@ -172,7 +172,7 @@ Was wäre, wenn sie es versuchen wollen?;Was wäre, wenn sie es versuchen wollte
 ⊙Wir mögen das Theater.;Wir mögen das Theater.;mögen Indikativ_Präsens wir Present
 ⊙Ihr mögen das neue Restaurant.;Ihr mögt das neue Restaurant.;mögen Indikativ_Präsens ihr Present
 ⊙Sie mögen Reisen.;Sie mögen Reisen.;mögen Indikativ_Präsens sie Present
-Er ___ den Film sehr. (Perfekt: mögen);Er hat den Film sehr gemocht.;mögen Indikativ_Perfekt er/sie/es Present_Perfect
+Er ___ den Film sehr ___. (Perfekt: mögen);Er hat den Film sehr gemocht.;mögen Indikativ_Perfekt er/sie/es Present_Perfect
 ←Ich mögen Schokolade.;Ich mochte Schokolade.;mögen Indikativ_Präteritum ich Simple_Past
 ←Du mögen Fußball.;Du mochtest Fußball.;mögen Indikativ_Präteritum du Simple_Past
 ←Er mögen Bücher.;Er mochte Bücher.;mögen Indikativ_Präteritum er/sie/es Simple_Past

@@ -17,7 +17,7 @@ templates = {
     "Imperativs": "Imperativ ({2}) · {1}<br><span class=\"de_verb\">{{{{c1::{0}::{1}}}}}</span>!",
     "Partizip I": "Partizip I · {1}<br><span class=\"de_verb\">{{{{c1::{0}::{1}}}}}</span>",
     "Partizip II": "Partizip II · {1}<br><span class=\"de_verb\">{{{{c1::{0}::{1}}}}}</span>",
-    "Infinitiv": "Infinitiv mit zu<br><span class=\"cloze_hilite\">er {1}</span><br>zu <span class=\"de_verb\">{{{{c1::{0}}}}}</span>"
+    "Infinitiv": "Infinitiv mit zu<br><span class=\"cloze_hilite\">{2} {1}</span><br>zu <span class=\"de_verb\">{{{{c1::{0}}}}}</span>"
 }
 
 # Borrowed from Lisardo https://www.asiteaboutnothing.net/w_ultimate_spanish_conjugation.html#tags

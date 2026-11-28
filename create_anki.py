@@ -16,22 +16,17 @@ from utils.helpers import (
 # word = person + " " + form
 # sentence = get_sentence_template(tense, word, verb_name)
 def get_sentence_template(tense, form, infinitive, person=""):
-    if tense == "Imperativs":
+    if tense == "Infinitiv":
+        person_with_space = "es" if form == "geschehen" else "er"
+    elif tense == "Imperativs":
         person_with_space = person
     elif person == "Sie":
         person_with_space = "sie (Plural) / Sie " if infinitive != "geschehen" else "sie (Plural) "
     elif person == "er":
-        person_with_space = "er/sie/es "
+        person_with_space = "es " if infinitive == "geschehen" else "er/sie/es "
     else:
         person_with_space = f"{person} " if person else ""
-    sentence_template = templates.get(tense, "").format(
-        form, infinitive, person_with_space
-    )
-    if tense == "Infinitive":
-        sentence = sentence_template.replace("[...]", f"{{c1::{tense}}}")
-    else:
-        sentence = sentence_template.replace("[...]", f"{{c1::{form}}}")
-    return sentence
+    return templates[tense].format(form, infinitive, person_with_space)
 
 
 def create_anki_deck(verb_data):
