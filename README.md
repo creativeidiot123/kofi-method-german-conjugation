@@ -9,6 +9,10 @@ Inspired by [Lisardo's Kofi Method](https://www.asiteaboutnothing.net/w_ultimate
 ### Link to AnkiWeb
 [Anki Web](https://ankiweb.net/shared/info/778251741?cb=1704294165043)
 
+## Everyday German edition
+
+For spoken German and frequency-informed learning, see [the Everyday edition](EVERYDAY.md). The original full-paradigm edition is retained below.
+
 ## What's Included
 
 1. I would read Lisardo's explanation on how to pace your study [Link](https://www.asiteaboutnothing.net/w_ultimate_spanish_conjugation.html#how)
