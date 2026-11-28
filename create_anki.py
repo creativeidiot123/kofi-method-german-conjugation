@@ -16,15 +16,17 @@ from utils.helpers import (
 # word = person + " " + form
 # sentence = get_sentence_template(tense, word, verb_name)
 def get_sentence_template(tense, form, infinitive, person=""):
-    person_with_space = f"{person} " if person else ""
-    sentence_template = templates.get(tense, "").format(
-        form, infinitive, person_with_space
-    )
-    if tense == "Infinitive":
-        sentence = sentence_template.replace("[...]", f"{{c1::{tense}}}")
+    if tense == "Infinitiv":
+        person_with_space = "es" if form == "geschehen" else "er"
+    elif tense == "Imperativs":
+        person_with_space = person
+    elif person == "Sie":
+        person_with_space = "sie (Plural) / Sie " if infinitive != "geschehen" else "sie (Plural) "
+    elif person == "er":
+        person_with_space = "es " if infinitive == "geschehen" else "er/sie/es "
     else:
-        sentence = sentence_template.replace("[...]", f"{{c1::{form}}}")
-    return sentence
+        person_with_space = f"{person} " if person else ""
+    return templates[tense].format(form, infinitive, person_with_space)
 
 
 def create_anki_deck(verb_data):
@@ -70,7 +72,7 @@ def create_anki_deck(verb_data):
     # audio_files = synthesize_template_speech()
     # print("Audio files to be included in the package:", audio_files)
 
-    with open("results.txt", "w+") as file:
+    with open("results.txt", "w+", encoding="utf-8") as file:
 
         all_notes = []
         for verb_name, note, conjugations in verb_data:
@@ -107,10 +109,10 @@ def create_anki_deck(verb_data):
                             singular = person
                             plural = form
                             for i, imperativ in enumerate([singular, plural]):
+                                subject = "du" if i == 0 else "ihr"
                                 sentence = get_sentence_template(
-                                    tense, imperativ, verb_name
+                                    tense, imperativ, verb_name, subject
                                 )
-                                subject = "du" if i == 0 else "ihr/Sie"
                                 tags = get_tags(tense, verb_name, subject)
                                 audio = conjugated_audio(verb_name, imperativ)
                                 audio_files.append(audio)
@@ -146,7 +148,6 @@ def create_anki_deck(verb_data):
             audio = conjugated_audio(verb_name, verb_name)
             audio_files.append(audio)
             all_notes.append(make_note(kofi_model, sentence, note, tags, audio))
-            break
 
     ordered_notes = order_notes(all_notes)
     my_deck = genanki.Deck(deck_id=ge_deck_id, name=ge_deck_name)
