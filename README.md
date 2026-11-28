@@ -15,7 +15,7 @@ Inspired by [Lisardo's Kofi Method](https://www.asiteaboutnothing.net/w_ultimate
 2. I would go to "Filtering out Konjunktiv II Präteritum" to see about one modification I would recommend to filter in this deck.
 *If you filter out the deck then the amount of cards listed won't match the verb list below. Check manually*
 
-Here is the list of verbs. The numbers tell you how many cards to add when you're ready for a new verb.
+Here is the list of verbs. The numbers below describe the original deck; the revised generator may produce different counts.
 https://jakubmarian.com/list-of-irregular-strong-german-verbs/
 
 (List of Verbs)
@@ -165,7 +165,7 @@ List of Tags:
 
 - Präsens (Present Tense): "Du sprichst" (You speak)
 - Indikativ Präteritum (Simple Past Tense): "Du sprachst" (You spoke)
-- Konjunktiv II Präteritum (Subjunctive Past Tense): "Du sprächest" (You spoke)
+- Konjunktiv II Präteritum (Subjunctive Past Tense): "Du sprächest" (You would speak)
 - Imperativ (Imperative Mood): "Sprich!" (Speak!)
 - Partizip I (Present Participle): "sprechend" (speaking)
 - Partizip II (Past Participle): "gesprochen" (spoken)
@@ -175,7 +175,7 @@ These forms are the building blocks of German verb conjugation.
 
 ### Filtering out Konjunktiv II Präteritum
 
-The Konjunktiv II Präteritum is not commonly used in everyday German. But, it is still included in this deck for those who would like to use it.
+The Synthetic Konjunktiv II forms of many lexical verbs are less common in everyday German than the würde + infinitive construction; forms such as wäre, hätte, könnte and müsste are common. But, it is still included in this deck for those who would like to use it.
 I on the other hand will choose to remove it, BUT, not for modal verbs where it is used in everyday German.
 
 If you would like to do the same follow these instructions:

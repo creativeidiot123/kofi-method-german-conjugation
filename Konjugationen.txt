@@ -127,13 +127,13 @@ Imperativs: denk, denkt!
 Partizip I: denkend
 Partizip II: gedacht
 #### zu dürfen
-Note: The first person singular is “ichdarf”. For subjunctive, only “dürfte” is possible (“würde dürfen” does not exist). In the past, “durfte” is usually preferred. When used with another infinitive, past participle changes to the infinitive, e.g. “ich habe es machen dürfen”.
+Note: The usual Konjunktiv II form is dürfte. Partizip II: gedurft. With a dependent infinitive, use the Ersatzinfinitiv: Ich habe gehen dürfen.
 Präsens: ich darf du darfst er darf wir dürfen ihr dürft Sie dürfen
 Ind. Präteritum: ich durfte du durftest er durfte wir durften ihr durftet Sie durften
 Sub. Präteritum: ich dürfte du dürftest er dürfte wir dürften ihr dürftet Sie dürften
 Imperativs:
 Partizip I: dürfend
-Partizip II: dürfen,
+Partizip II: gedurft
 #### zu empfehlen
 Note: This verb doesn’t follow the conjugation of “fehlen”, which is completely regular.
 Präsens: ich empfehle du empfiehlst er empfiehlt wir empfehlen ihr empfehlt Sie empfehlen
@@ -247,7 +247,7 @@ Imperativs: gilt! geltet!
 Partizip I: geltend
 Partizip II: gegolten
 #### zu geschehen
-Note: Only the third person exists.
+Note: Usually used with third-person subjects only (es geschieht, Dinge geschehen).
 Präsens: ich – du – er geschieht wir – ihr – Sie geschehen
 Ind. Präteritum: ich – du – er geschah wir – ihr – Sie geschahen
 Sub. Präteritum: ich – du – er geschähe wir – ihr – Sie geschähen
@@ -303,10 +303,10 @@ Imperativs: halt, haltet!
 Partizip I: haltend
 Partizip II: gehalten
 #### zu heben
-Note:
+Note: The usual modern forms are hob and höbe; hub and hübe are dated variants.
 Präsens: ich hebe du hebst er hebt wir heben ihr hebt Sie heben
-Ind. Präteritum: ich hub du hubst er hub wir huben ihr hubt Sie huben
-Sub. Präteritum: ich hübe du hübst er hübe wir hüben ihr hübt Sie hüben
+Ind. Präteritum: ich hob du hobst er hob wir hoben ihr hobt Sie hoben
+Sub. Präteritum: ich höbe du höbest er höbe wir höben ihr höbet Sie höben
 Imperativs: heb, hebt!
 Partizip I: hebend
 Partizip II: gehoben
@@ -343,13 +343,13 @@ Imperativs: komm, kommt!
 Partizip I: kommend
 Partizip II: gekommen
 #### zu können
-Note: The first person singular is “ich kann”. For subjunctive, only “könnte” is possible (“würde können” does not exist). In the past, “konnte” is usually preferred. When used with another infinitive, past participle changes to the infinitive, e.g. “ich habe es machen können”.
+Note: The usual Konjunktiv II form is könnte. Partizip II: gekonnt. With a dependent infinitive, use the Ersatzinfinitiv: Ich habe kommen können.
 Präsens: ich kann du kannst er kann wir können ihr könnt Sie können
 Ind. Präteritum: ich konnte du konntest er konnte wir konnten ihr konntet Sie konnten
 Sub. Präteritum: ich könnte du könntest er könnte wir könnten ihr könntet Sie könnten
 Imperativs:
 Partizip I: könnend
-Partizip II: können,
+Partizip II: gekonnt
 #### zu kriechen
 Note:
 Präsens: ich krieche du kriechst er kriecht wir kriechen ihr kriecht Sie kriechen
@@ -359,13 +359,13 @@ Imperativs: kriech, kriecht!
 Partizip I: kriechend
 Partizip II: gekrochen
 #### zu lassen
-Note: For subjunctive, both “ließe” and “würde lassen” are common.
+Note: Partizip II: gelassen (Ich habe den Schlüssel dort gelassen). With a dependent infinitive, use the Ersatzinfinitiv (Ich habe ihn gehen lassen). Both ließe and würde lassen are possible.
 Präsens: ich lasse du lässt er lässt wir lassen ihr lasst Sie lassen
 Ind. Präteritum: ich ließ du ließest er ließ wir ließen ihr ließt Sie ließen
 Sub. Präteritum: ich ließe du ließest er ließe wir ließen ihr ließet Sie ließen
 Imperativs: lass, lasst!
 Partizip I: lassend
-Partizip II: gelassen,
+Partizip II: gelassen
 #### zu laufen
 Note:
 Präsens: ich laufe du läufst er läuft wir laufen ihr lauft Sie laufen
@@ -407,21 +407,21 @@ Imperativs: miss! messt!
 Partizip I: messend
 Partizip II: gemessen
 #### zu mögen
-Note: The first person singular is “ich mag”. The subjunctive acts as a full modal verb, meaning “would like to”, e.g. “ich möchte ihn treffen” (I would like to meet him).
+Note: Partizip II: gemocht. The Konjunktiv II form möchte commonly expresses a wish, e.g. Ich möchte ihn treffen.
 Präsens: ich mag du magst er mag wir mögen ihr mögt Sie mögen
 Ind. Präteritum: ich mochte du mochtest er mochte wir mochten ihr mochtet Sie mochten
 Sub. Präteritum: ich möchte du möchtest er möchte wir möchten ihr möchtet Sie möchten
 Imperativs:
 Partizip I: mögend
-Partizip II: mögen,
+Partizip II: gemocht
 #### zu müssen
-Note: The first person singular is “ich muss”. For subjunctive, only “müsste” is possible (“würde müssen” does not exist). In the past, “musste” is usually preferred. When used with another infinitive, past participle changes to the infinitive, e.g. “ich habe es machen müssen”.
+Note: The usual Konjunktiv II form is müsste. Partizip II: gemusst. With a dependent infinitive, use the Ersatzinfinitiv: Ich habe arbeiten müssen.
 Präsens: ich muss du musst er muss wir müssen ihr müsst Sie müssen
 Ind. Präteritum: ich musste du musstest er musste wir mussten ihr musstet Sie mussten
 Sub. Präteritum: ich müsste du müsstest er müsste wir müssten ihr müsstet Sie müssten
 Imperativs:
 Partizip I: müssend
-Partizip II: müssen,
+Partizip II: gemusst
 #### zu nehmen
 Note:
 Präsens: ich nehme du nimmst er nimmt wir nehmen ihr nehmt Sie nehmen
@@ -543,10 +543,10 @@ Imperativs: schreib, schreibt!
 Partizip I: schreibend
 Partizip II: geschrieben
 #### zu schreien
-Note:
+Note: The simple Konjunktiv II forms coincide with the Präteritum. In ordinary usage, würde schreien is clearer.
 Präsens: ich schreie du schreist er schreit wir schreien ihr schreit Sie schreien
 Ind. Präteritum: ich schrie du schriest er schrie wir schrien ihr schriet Sie schrien
-Ind. Präteritum: ich schrie du schriest er schrie wir schrien ihr schriet Sie schrien
+Sub. Präteritum: ich schrie du schriest er schrie wir schrien ihr schriet Sie schrien
 Imperativs: schrei, schreit!
 Partizip I: schreiend
 Partizip II: geschrien
@@ -589,7 +589,7 @@ Ind. Präteritum: ich sah du sahst er sah wir sahen ihr saht Sie sahen
 Sub. Präteritum: ich sähe du sähst er sähe wir sähen ihr säht Sie sähen
 Imperativs: sieh, seht!
 Partizip I: sehend
-Partizip II: gesehen,
+Partizip II: gesehen
 #### zu senden
 Note: This conjugation is used when “senden” means “to send something physically”, such as a package or a letter. It can also mean “to broadcast or send electronically”, but in this sense it is regular, e.g. “ich habe ihm eine E-Mail gesendet” (I have sent him an e-mail).
 Präsens: ich sende du sendest er sendet wir senden ihr sendet Sie senden
@@ -623,13 +623,13 @@ Imperativs: sitz! sitzt!
 Partizip I: sitzend
 Partizip II: gesessen
 #### zu sollen
-Note: The first person singular is “ich soll”. For subjunctive, only “sollte” is possible (“würde sollen” does not exist). In the past, “sollte” is usually preferred. When used with another infinitive, past participle changes to the infinitive, e.g. “ich habe es machen sollen”.
+Note: Konjunktiv II and Präteritum have identical forms. Partizip II: gesollt. With a dependent infinitive, use the Ersatzinfinitiv: Ich habe warten sollen.
 Präsens: ich soll du sollst er soll wir sollen ihr sollt Sie sollen
 Ind. Präteritum: ich sollte du solltest er sollte wir sollten ihr solltet Sie sollten
-Ind. Präteritum: ich sollte du solltest er sollte wir sollten ihr solltet Sie sollten
+Sub. Präteritum: ich sollte du solltest er sollte wir sollten ihr solltet Sie sollten
 Imperativs:
 Partizip I: sollend
-Partizip II: sollen,
+Partizip II: gesollt
 #### zu sprechen
 Note:
 Präsens: ich spreche du sprichst er spricht wir sprechen ihr sprecht Sie sprechen
@@ -735,7 +735,7 @@ Imperativs: treib, treibt!
 Partizip I: treibend
 Partizip II: getrieben
 #### zu treten
-Note: In the meaning “to step somewhere”, the auxiliary verb is “haben”, e.g. “beim Tanzen hat er seiner Partnerin auf den Fuß getreten” (he stepped on his partner’s foot while dancing”. In the meaning “to make a few steps”, the auxiliary verb is “sein”, e.g. “er ist zu uns getreten” (he approached us).
+Note: With an object or in expressions such as jemandem auf den Fuß treten, haben is used; for movement to a place, sein is used.
 Präsens: ich trete du trittst er tritt wir treten ihr tretet Sie treten
 Ind. Präteritum: ich trat du tratst er trat wir traten ihr tratet Sie traten
 Sub. Präteritum: ich träte du trätest er träte wir träten ihr trätet Sie träten
@@ -751,7 +751,7 @@ Imperativs: trink, trinkt!
 Partizip I: trinkend
 Partizip II: getrunken
 #### zu trügen
-Note: The subjunctive for “betrügen” (a more usual word for “to deceive”) is “betrüge”.
+Note: A literary verb meaning to deceive or be deceptive. Its prefixed relative betrügen has Konjunktiv II betröge.
 Präsens: ich trüge du trügst er trügt wir trügen ihr trügt Sie trügen
 Ind. Präteritum: ich trog du trogst er trog wir trogen ihr trogt Sie trogen
 Sub. Präteritum: ich tröge du trögst er tröge wir trögen ihr trögt Sie trögen
@@ -815,10 +815,10 @@ Imperativs: wasch, wascht!
 Partizip I: waschend
 Partizip II: gewaschen
 #### zu wenden
-Note:
+Note: For turning a vehicle or turning something over, use wendete and gewendet. In other senses, wandte and gewandt are also possible. The weak Konjunktiv II coincides with the weak Präteritum.
 Präsens: ich wende du wendest er wendet wir wenden ihr wendet Sie wenden
 Ind. Präteritum: ich wendete du wendetest er wendete wir wendeten ihr wendetet Sie wendeten
-Ind. Präteritum: ich wendete du wendetest er wendete wir wendeten ihr wendetet Sie wendeten
+Sub. Präteritum: ich wendete du wendetest er wendete wir wendeten ihr wendetet Sie wendeten
 Imperativs: wend, wendet!
 Partizip I: wendend
 Partizip II: gewendet

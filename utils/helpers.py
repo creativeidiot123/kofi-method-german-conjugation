@@ -24,9 +24,11 @@ def parse_verb_file(filename):
 
             for line in lines[1:]:
                 if line.startswith("Note:"):
-                    note = line.replace("Note: ", "").strip()
+                    note = line.split(":", 1)[1].strip()
                 elif ':' in line:
                     tense, conj = line.split(":", 1)
+                    if tense.strip() in conjugations:
+                        raise ValueError(f"Duplicate tense {tense} for {verb_name}")
                     conjugations[tense.strip()] = conj.strip()
 
             verb_data.append((verb_name, note, conjugations))
@@ -100,12 +102,12 @@ def order_notes(notes):
             (tag for tag in note[0].tags if tag.startswith("tense:")), None)
         tense = tense_tag.split(":")[1] if tense_tag else None
         person_tag = next(
-            (tag for tag in note[0].tags if tag.startswith("person:")), None)
+            (tag for tag in note[0].tags if tag.startswith("subject:")), None)
         person = person_tag.split(":")[1] if person_tag else None
         tense_index = custom_tense_order.index(
             tense) if tense in custom_tense_order else len(custom_tense_order)
-        person_index = person_order.index(
-            person) if person in person_order else len(person_order)
+        person_key = f"tag:{person}"
+        person_index = person_order.index(person_key) if person_key in person_order else len(person_order)
         return tense_index, person_index
 
     # Sort within each verb group

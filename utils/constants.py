@@ -11,13 +11,13 @@ person_order = ["tag:ich", "tag:du", "tag:er/sie/es",
 modal_verbs = ["können", "müssen", "wollen", "sollen", "dürfen", "mögen"]
 
 templates = {
-    "Präsens": "⊙ Jetzt gerade, ⊙<br>{2} <span class=\"de_verb\">{{{{c1::{0}::{1}}}}}</span> über die Vergangenheit.",
-    "Ind. Präteritum": "← Zu dieser Zeit, oft, ←<br>{2} <span class=\"de_verb\">{{{{c1::{0}::{1}}}}}</span> gestern über die Vergangenheit",
-    "Sub. Präteritum": "↫ Es war überraschend, dass ↫<br>{2} <span class=\"de_verb\">{{{{c1::{0}::{1}}}}}</span> gestern über die Vergangenheit",
-    "Imperativs": "Bitte, Mann, <br><span class=\"de_verb\">{{{{c1::{0}::{1}}}}}</span> jetzt!",
-    "Partizip I": "Beim <span class=\"de_verb\">{{{{c1::{0}::{1}}}}}</span> denkt er an die Vergangenheit",
-    "Partizip II": "Das Objekt is <span class=\"de_verb\">{{{{c1::{0}::{1}}}}}</span> worden",
-    "Infinitiv": "Das Verb in<br><span class=\"cloze_hilite\"> er {1} </span><br>ist zu <span class=\"de_verb\">{{{{c1::{0}}}}}</span>"
+    "Präsens": "⊙ Präsens · {1}<br>{2}<span class=\"de_verb\">{{{{c1::{0}::{1}}}}}</span>",
+    "Ind. Präteritum": "← Präteritum (Indikativ) · {1}<br>{2}<span class=\"de_verb\">{{{{c1::{0}::{1}}}}}</span>",
+    "Sub. Präteritum": "↫ Konjunktiv II · {1}<br>{2}<span class=\"de_verb\">{{{{c1::{0}::{1}}}}}</span>",
+    "Imperativs": "Imperativ ({2}) · {1}<br><span class=\"de_verb\">{{{{c1::{0}::{1}}}}}</span>!",
+    "Partizip I": "Partizip I · {1}<br><span class=\"de_verb\">{{{{c1::{0}::{1}}}}}</span>",
+    "Partizip II": "Partizip II · {1}<br><span class=\"de_verb\">{{{{c1::{0}::{1}}}}}</span>",
+    "Infinitiv": "Infinitiv mit zu<br><span class=\"cloze_hilite\">er {1}</span><br>zu <span class=\"de_verb\">{{{{c1::{0}}}}}</span>"
 }
 
 # Borrowed from Lisardo https://www.asiteaboutnothing.net/w_ultimate_spanish_conjugation.html#tags

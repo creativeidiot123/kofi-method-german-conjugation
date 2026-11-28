@@ -37,7 +37,7 @@ Note:
 Verb: denken
 Note:
 Verb: dürfen
-Note: The first person singular is “ichdarf”. For subjunctive, only “dürfte” is possible (“würde dürfen” does not exist). In the past, “durfte” is usually preferred. When used with another infinitive, past participle changes to the infinitive, e.g. “ich habe es machen dürfen”.
+Note: The usual Konjunktiv II form is dürfte. Partizip II: gedurft. With a dependent infinitive, use the Ersatzinfinitiv: Ich habe gehen dürfen.
 Verb: empfehlen
 Note: This verb doesn’t follow the conjugation of “fehlen”, which is completely regular.
 Verb: erschrecken
@@ -77,7 +77,7 @@ Note:
 Verb: geraten
 Note:
 Verb: geschehen
-Note: Only the third person exists.
+Note: Usually used with third-person subjects only (es geschieht, Dinge geschehen).
 Verb: gewinnen
 Note:
 Verb: gießen
@@ -97,7 +97,7 @@ Note:
 Verb: hängen
 Note:
 Verb: heben
-Note:
+Note: The usual modern forms are hob and höbe; hub and hübe are dated variants.
 Verb: heißen
 Note:
 Verb: helfen
@@ -109,13 +109,13 @@ Note:
 Verb: kommen
 Note: For subjunctive, both “käme” and “würde kommen” are common. Notice also that “bekommen” has “haben” as auxiliary verb, although it is derived from “kommen”.
 Verb: können
-Note: The first person singular is “ich kann”. For subjunctive, only “könnte” is possible (“würde können” does not exist). In the past, “konnte” is usually preferred. When used with another infinitive, past participle changes to the infinitive, e.g. “ich habe es machen können”.
+Note: The usual Konjunktiv II form is könnte. Partizip II: gekonnt. With a dependent infinitive, use the Ersatzinfinitiv: Ich habe kommen können.
 Verb: kriechen
 Note:
 Verb: laden
 Note:
 Verb: lassen
-Note: For subjunctive, both “ließe” and “würde lassen” are common.
+Note: Partizip II: gelassen (Ich habe den Schlüssel dort gelassen). With a dependent infinitive, use the Ersatzinfinitiv (Ich habe ihn gehen lassen). Both ließe and würde lassen are possible.
 Verb: laufen
 Note:
 Verb: leiden
@@ -131,9 +131,9 @@ Note:
 Verb: messen
 Note:
 Verb: mögen
-Note: The first person singular is “ich mag”. The subjunctive acts as a full modal verb, meaning “would like to”, e.g. “ich möchte ihn treffen” (I would like to meet him).
+Note: Partizip II: gemocht. The Konjunktiv II form möchte commonly expresses a wish, e.g. Ich möchte ihn treffen.
 Verb: müssen
-Note: The first person singular is “ich muss”. For subjunctive, only “müsste” is possible (“würde müssen” does not exist). In the past, “musste” is usually preferred. When used with another infinitive, past participle changes to the infinitive, e.g. “ich habe es machen müssen”.
+Note: The usual Konjunktiv II form is müsste. Partizip II: gemusst. With a dependent infinitive, use the Ersatzinfinitiv: Ich habe arbeiten müssen.
 Verb: nehmen
 Note:
 Verb: nennen
@@ -175,7 +175,7 @@ Note:
 Verb: schreiben
 Note:
 Verb: schreien
-Note:
+Note: The simple Konjunktiv II forms coincide with the Präteritum. In ordinary usage, würde schreien is clearer.
 Verb: schweigen
 Note:
 Verb: schwellen
@@ -199,7 +199,7 @@ Note:
 Verb: sitzen
 Note: The auxiliary verb “sein” is used in the South of Germany, “haben” is used in the North of Germany.
 Verb: sollen
-Note: The first person singular is “ich soll”. For subjunctive, only “sollte” is possible (“würde sollen” does not exist). In the past, “sollte” is usually preferred. When used with another infinitive, past participle changes to the infinitive, e.g. “ich habe es machen sollen”.
+Note: Konjunktiv II and Präteritum have identical forms. Partizip II: gesollt. With a dependent infinitive, use the Ersatzinfinitiv: Ich habe warten sollen.
 Verb: sprechen
 Note:
 Verb: springen
@@ -229,11 +229,11 @@ Note:
 Verb: treiben
 Note: The auxiliary verb is “haben” in all meanings apart from “being moved forward”, e.g. “das Eis ist auf dem Spiegel des Flusses getrieben” (the ice moved on the surface of the river).
 Verb: treten
-Note: In the meaning “to step somewhere”, the auxiliary verb is “haben”, e.g. “beim Tanzen hat er seiner Partnerin auf den Fuß getreten” (he stepped on his partner’s foot while dancing”. In the meaning “to make a few steps”, the auxiliary verb is “sein”, e.g. “er ist zu uns getreten” (he approached us).
+Note: With an object or in expressions such as jemandem auf den Fuß treten, haben is used; for movement to a place, sein is used.
 Verb: trinken
 Note:
 Verb: trügen
-Note: The subjunctive for “betrügen” (a more usual word for “to deceive”) is “betrüge”.
+Note: A literary verb meaning to deceive or be deceptive. Its prefixed relative betrügen has Konjunktiv II betröge.
 Verb: tun
 Note:
 Verb: verbergen
@@ -255,7 +255,7 @@ Note:
 Verb: waschen
 Note:
 Verb: wenden
-Note:
+Note: For turning a vehicle or turning something over, use wendete and gewendet. In other senses, wandte and gewandt are also possible. The weak Konjunktiv II coincides with the weak Präteritum.
 Verb: werben
 Note:
 Verb: werden

@@ -105,7 +105,7 @@ for verb_info in verbs:
     f = open("Konjugationen.txt", "a")
     print(f"################################################ VERB - {verb}")
     for section in sections:
-        if "starkes" or "unregelmäßiges" in section.text:
+        if "starkes" in section.text or "unregelmäßiges" in section.text:
             ###!
             print(section)
             a = section.find('a', {"class": "vignette__link"})
@@ -162,19 +162,8 @@ for verb_info in verbs:
                         ['#### ', "zu ", verb, "\n"])
                     f.writelines(["Note: ", note, "\n"])  # Include the note
                 else:
-                    tense = ""
-                    if conjugations[i] == prasens:
-                        tense = "Präsens"
-                    elif conjugations[i] == prateritums:
-                        tense = "Ind. Präteritum"
-                    elif conjugations[i] == prateritums_sub:
-                        tense = "Sub. Präteritum"
-                    elif conjugations[i] == imperativs:
-                        tense = "Imperativs"
-                    elif conjugations[i] == partizipIs:
-                        tense = "Partizip I"
-                    elif conjugations[i] == partizipIIs:
-                        tense = "Partizip II"
+                    tense = ["", "Präsens", "Ind. Präteritum", "Sub. Präteritum",
+                             "Imperativs", "Partizip I", "Partizip II"][i]
 
                     # print(conjugations[i], "normal print")
                     # print(" ".join(conjugations[i]), f"count -> {i}")
