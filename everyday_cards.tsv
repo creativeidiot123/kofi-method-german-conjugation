@@ -1,9 +1,9 @@
 id	priority	verb	form	subject	prompt	answer	notes
-sein:Präsens:0	01_Core	sein	Präsens	0	Ich {{c1::bin::sein}} zu Hause.	Ich bin zu Hause.	
+sein:Präsens:0	01_Core	sein	Präsens	0	Ich {{c1::bin::sein}} gleich fertig.	Ich bin gleich fertig.	
 sein:Präsens:1	01_Core	sein	Präsens	1	{{c1::Bist::sein}} du zu Hause?	Bist du zu Hause?	
-sein:Präsens:2	01_Core	sein	Präsens	2	Er {{c1::ist::sein}} zu Hause.	Er ist zu Hause.	
-sein:Präsens:3	01_Core	sein	Präsens	3	Wir {{c1::sind::sein}} zu Hause.	Wir sind zu Hause.	
-sein:Präsens:4	01_Core	sein	Präsens	4	Ihr {{c1::seid::sein}} zu Hause.	Ihr seid zu Hause.	
+sein:Präsens:2	01_Core	sein	Präsens	2	Sie {{c1::ist::sein}} gerade unterwegs.	Sie ist gerade unterwegs.	
+sein:Präsens:3	01_Core	sein	Präsens	3	Wir {{c1::sind::sein}} schon da.	Wir sind schon da.	
+sein:Präsens:4	01_Core	sein	Präsens	4	{{c1::Seid::sein}} ihr noch wach?	Seid ihr noch wach?	
 sein:Präsens:5	01_Core	sein	Präsens	5	Sie {{c1::sind::sein}} zu Hause.	Sie sind zu Hause.	Sie = they or formal you.
 sein:Präsens:spoken	01_Core	sein	Präsens	spoken	Ich {{c1::bin::sein}} gleich da.	Ich bin gleich da.	
 sein:Perfekt:0	01_Core	sein	Perfekt	0	Ich {{c1::bin::Hilfsverb}} schon mal hier {{c1::gewesen::sein}}.	Ich bin schon mal hier gewesen.	
@@ -24,10 +24,10 @@ sein:Konjunktiv_II:5	01_Core	sein	Konjunktiv_II	5	Sie {{c1::wären::sein}} jetzt
 sein:Imperativ:0	01_Core	sein	Imperativ	0	{{c1::Sei::sein (du)}} bitte vorsichtig!	Sei bitte vorsichtig!	
 sein:Imperativ:1	01_Core	sein	Imperativ	1	{{c1::Seid::sein (ihr)}} bitte vorsichtig!	Seid bitte vorsichtig!	
 haben:Präsens:0	01_Core	haben	Präsens	0	Ich {{c1::habe::haben}} keine Zeit.	Ich habe keine Zeit.	
-haben:Präsens:1	01_Core	haben	Präsens	1	{{c1::Hast::haben}} du keine Zeit?	Hast du keine Zeit?	
-haben:Präsens:2	01_Core	haben	Präsens	2	Er {{c1::hat::haben}} keine Zeit.	Er hat keine Zeit.	
-haben:Präsens:3	01_Core	haben	Präsens	3	Wir {{c1::haben::haben}} keine Zeit.	Wir haben keine Zeit.	
-haben:Präsens:4	01_Core	haben	Präsens	4	Ihr {{c1::habt::haben}} keine Zeit.	Ihr habt keine Zeit.	
+haben:Präsens:1	01_Core	haben	Präsens	1	{{c1::Hast::haben}} du kurz Zeit?	Hast du kurz Zeit?	
+haben:Präsens:2	01_Core	haben	Präsens	2	Er {{c1::hat::haben}} heute frei.	Er hat heute frei.	
+haben:Präsens:3	01_Core	haben	Präsens	3	Wir {{c1::haben::haben}} noch genug Zeit.	Wir haben noch genug Zeit.	
+haben:Präsens:4	01_Core	haben	Präsens	4	{{c1::Habt::haben}} ihr Hunger?	Habt ihr Hunger?	
 haben:Präsens:5	01_Core	haben	Präsens	5	Sie {{c1::haben::haben}} keine Zeit.	Sie haben keine Zeit.	Sie = they or formal you.
 haben:Perfekt:0	01_Core	haben	Perfekt	0	Ich {{c1::habe::Hilfsverb}} gestern keine Zeit {{c1::gehabt::haben}}.	Ich habe gestern keine Zeit gehabt.	
 haben:Perfekt:1	01_Core	haben	Perfekt	1	{{c1::Hast::Hilfsverb}} du gestern keine Zeit {{c1::gehabt::haben}}?	Hast du gestern keine Zeit gehabt?	
@@ -48,7 +48,7 @@ haben:Imperativ:0	01_Core	haben	Imperativ	0	{{c1::Hab::haben (du)}} Geduld!	Hab 
 haben:Imperativ:1	01_Core	haben	Imperativ	1	{{c1::Habt::haben (ihr)}} Geduld!	Habt Geduld!	
 werden:Präsens:0	01_Core	werden	Präsens	0	Ich {{c1::werde::werden}} langsam müde.	Ich werde langsam müde.	
 werden:Präsens:1	01_Core	werden	Präsens	1	{{c1::Wirst::werden}} du langsam müde?	Wirst du langsam müde?	
-werden:Präsens:2	01_Core	werden	Präsens	2	Er {{c1::wird::werden}} langsam müde.	Er wird langsam müde.	
+werden:Präsens:2	01_Core	werden	Präsens	2	Es {{c1::wird::werden}} langsam dunkel.	Es wird langsam dunkel.	
 werden:Präsens:3	01_Core	werden	Präsens	3	Wir {{c1::werden::werden}} langsam müde.	Wir werden langsam müde.	
 werden:Präsens:4	01_Core	werden	Präsens	4	Ihr {{c1::werdet::werden}} langsam müde.	Ihr werdet langsam müde.	
 werden:Präsens:5	01_Core	werden	Präsens	5	Sie {{c1::werden::werden}} langsam müde.	Sie werden langsam müde.	Sie = they or formal you.
@@ -70,14 +70,14 @@ werden:Konjunktiv_II:5	01_Core	werden	Konjunktiv_II	5	Sie {{c1::würden::werden}
 werden:Konjunktiv_II:conditional	01_Core	werden	Konjunktiv_II	conditional	Wenn ich mehr Zeit hätte, {{c1::würde::werden}} ich öfter kochen.	Wenn ich mehr Zeit hätte, würde ich öfter kochen.	
 werden:Futur_I:future	01_Core	werden	Futur_I	future	Ich {{c1::werde::werden}} dich morgen anrufen.	Ich werde dich morgen anrufen.	
 werden:Passiv:passive	01_Core	werden	Passiv	passive	Die Rechnung {{c1::wird::werden}} morgen bezahlt.	Die Rechnung wird morgen bezahlt.	
-können:Präsens:0	01_Core	können	Präsens	0	Ich {{c1::kann::können}} gut Deutsch sprechen.	Ich kann gut Deutsch sprechen.	
+können:Präsens:0	01_Core	können	Präsens	0	Ich {{c1::kann::können}} heute leider nicht kommen.	Ich kann heute leider nicht kommen.	
 können:Präsens:1	01_Core	können	Präsens	1	{{c1::Kannst::können}} du gut Deutsch sprechen?	Kannst du gut Deutsch sprechen?	
-können:Präsens:2	01_Core	können	Präsens	2	Er {{c1::kann::können}} gut Deutsch sprechen.	Er kann gut Deutsch sprechen.	
-können:Präsens:3	01_Core	können	Präsens	3	Wir {{c1::können::können}} gut Deutsch sprechen.	Wir können gut Deutsch sprechen.	
-können:Präsens:4	01_Core	können	Präsens	4	Ihr {{c1::könnt::können}} gut Deutsch sprechen.	Ihr könnt gut Deutsch sprechen.	
-können:Präsens:5	01_Core	können	Präsens	5	Sie {{c1::können::können}} gut Deutsch sprechen.	Sie können gut Deutsch sprechen.	Sie = they or formal you.
-können:Perfekt:0	01_Core	können	Perfekt	0	Ich {{c1::habe::Hilfsverb}} gut Deutsch sprechen {{c1::können::können}}.	Ich habe gut Deutsch sprechen können.	Ersatzinfinitiv with a dependent infinitive.
-können:Perfekt:1	01_Core	können	Perfekt	1	{{c1::Hast::Hilfsverb}} du gut Deutsch sprechen {{c1::können::können}}?	Hast du gut Deutsch sprechen können?	Ersatzinfinitiv with a dependent infinitive.
+können:Präsens:2	01_Core	können	Präsens	2	Er {{c1::kann::können}} dir bestimmt helfen.	Er kann dir bestimmt helfen.	
+können:Präsens:3	01_Core	können	Präsens	3	Wir {{c1::können::können}} uns morgen treffen.	Wir können uns morgen treffen.	
+können:Präsens:4	01_Core	können	Präsens	4	{{c1::Könnt::können}} ihr kurz warten?	Könnt ihr kurz warten?	
+können:Präsens:5	01_Core	können	Präsens	5	{{c1::Können::können}} Sie das bitte wiederholen?	Können Sie das bitte wiederholen?	Sie = they or formal you.
+können:Perfekt:0	01_Core	können	Perfekt	0	Ich {{c1::habe::Hilfsverb}} gestern nicht kommen {{c1::können::können}}.	Ich habe gestern nicht kommen können.	Ersatzinfinitiv with a dependent infinitive.
+können:Perfekt:1	01_Core	können	Perfekt	1	{{c1::Hast::Hilfsverb}} du das Problem lösen {{c1::können::können}}?	Hast du das Problem lösen können?	Ersatzinfinitiv with a dependent infinitive.
 können:Perfekt:2	01_Core	können	Perfekt	2	Er {{c1::hat::Hilfsverb}} gut Deutsch sprechen {{c1::können::können}}.	Er hat gut Deutsch sprechen können.	Ersatzinfinitiv with a dependent infinitive.
 können:Präteritum:0	01_Core	können	Präteritum	0	Ich {{c1::konnte::können}} gut Deutsch sprechen.	Ich konnte gut Deutsch sprechen.	Especially useful with auxiliaries, modals and for narration.
 können:Präteritum:1	01_Core	können	Präteritum	1	Du {{c1::konntest::können}} gut Deutsch sprechen.	Du konntest gut Deutsch sprechen.	Especially useful with auxiliaries, modals and for narration.
@@ -93,9 +93,9 @@ können:Konjunktiv_II:4	01_Core	können	Konjunktiv_II	4	Ihr {{c1::könntet::kön
 können:Konjunktiv_II:5	01_Core	können	Konjunktiv_II	5	Sie {{c1::könnten::können}} morgen kommen.	Sie könnten morgen kommen.	
 können:Konjunktiv_II:past	01_Core	können	Konjunktiv_II	past	Ich {{c1::hätte::haben}} dir helfen {{c1::können::können}}.	Ich hätte dir helfen können.	
 wollen:Präsens:0	01_Core	wollen	Präsens	0	Ich {{c1::will::wollen}} nach Hause gehen.	Ich will nach Hause gehen.	
-wollen:Präsens:1	01_Core	wollen	Präsens	1	{{c1::Willst::wollen}} du nach Hause gehen?	Willst du nach Hause gehen?	
+wollen:Präsens:1	01_Core	wollen	Präsens	1	Was {{c1::willst::wollen}} du essen?	Was willst du essen?	
 wollen:Präsens:2	01_Core	wollen	Präsens	2	Er {{c1::will::wollen}} nach Hause gehen.	Er will nach Hause gehen.	
-wollen:Präsens:3	01_Core	wollen	Präsens	3	Wir {{c1::wollen::wollen}} nach Hause gehen.	Wir wollen nach Hause gehen.	
+wollen:Präsens:3	01_Core	wollen	Präsens	3	Wir {{c1::wollen::wollen}} morgen zusammen kochen.	Wir wollen morgen zusammen kochen.	
 wollen:Präsens:4	01_Core	wollen	Präsens	4	Ihr {{c1::wollt::wollen}} nach Hause gehen.	Ihr wollt nach Hause gehen.	
 wollen:Präsens:5	01_Core	wollen	Präsens	5	Sie {{c1::wollen::wollen}} nach Hause gehen.	Sie wollen nach Hause gehen.	Sie = they or formal you.
 wollen:Perfekt:0	01_Core	wollen	Perfekt	0	Ich {{c1::habe::Hilfsverb}} nach Hause gehen {{c1::wollen::wollen}}.	Ich habe nach Hause gehen wollen.	Ersatzinfinitiv with a dependent infinitive.
@@ -108,8 +108,8 @@ wollen:Präteritum:3	01_Core	wollen	Präteritum	3	Wir {{c1::wollten::wollen}} na
 wollen:Präteritum:4	01_Core	wollen	Präteritum	4	Ihr {{c1::wolltet::wollen}} nach Hause gehen.	Ihr wolltet nach Hause gehen.	Especially useful with auxiliaries, modals and for narration.
 wollen:Präteritum:5	01_Core	wollen	Präteritum	5	Sie {{c1::wollten::wollen}} nach Hause gehen.	Sie wollten nach Hause gehen.	Especially useful with auxiliaries, modals and for narration.
 wissen:Präsens:0	01_Core	wissen	Präsens	0	Ich {{c1::weiß::wissen}} die Antwort.	Ich weiß die Antwort.	
-wissen:Präsens:1	01_Core	wissen	Präsens	1	{{c1::Weißt::wissen}} du die Antwort?	Weißt du die Antwort?	
-wissen:Präsens:2	01_Core	wissen	Präsens	2	Er {{c1::weiß::wissen}} die Antwort.	Er weiß die Antwort.	
+wissen:Präsens:1	01_Core	wissen	Präsens	1	{{c1::Weißt::wissen}} du, wo er wohnt?	Weißt du, wo er wohnt?	
+wissen:Präsens:2	01_Core	wissen	Präsens	2	Sie {{c1::weiß::wissen}} schon Bescheid.	Sie weiß schon Bescheid.	
 wissen:Präsens:3	01_Core	wissen	Präsens	3	Wir {{c1::wissen::wissen}} die Antwort.	Wir wissen die Antwort.	
 wissen:Präsens:4	01_Core	wissen	Präsens	4	Ihr {{c1::wisst::wissen}} die Antwort.	Ihr wisst die Antwort.	
 wissen:Präsens:5	01_Core	wissen	Präsens	5	Sie {{c1::wissen::wissen}} die Antwort.	Sie wissen die Antwort.	Sie = they or formal you.
@@ -123,21 +123,21 @@ wissen:Präteritum:5	01_Core	wissen	Präteritum	5	Sie {{c1::wussten::wissen}} da
 wissen:Konjunktiv_II:0	01_Core	wissen	Konjunktiv_II	0	Ich {{c1::wüsste::wissen}} gern mehr darüber.	Ich wüsste gern mehr darüber.	
 wissen:Konjunktiv_II:1	01_Core	wissen	Konjunktiv_II	1	Du {{c1::wüsstest::wissen}} gern mehr darüber.	Du wüsstest gern mehr darüber.	
 sagen:Präsens:0	01_Core	sagen	Präsens	0	Ich {{c1::sage::sagen}} das ganz ehrlich.	Ich sage das ganz ehrlich.	
-sagen:Präsens:1	01_Core	sagen	Präsens	1	{{c1::Sagst::sagen}} du das ganz ehrlich?	Sagst du das ganz ehrlich?	
+sagen:Präsens:1	01_Core	sagen	Präsens	1	Was {{c1::sagst::sagen}} du dazu?	Was sagst du dazu?	
 sagen:Präsens:2	01_Core	sagen	Präsens	2	Er {{c1::sagt::sagen}} das ganz ehrlich.	Er sagt das ganz ehrlich.	
 sagen:Präsens:3	01_Core	sagen	Präsens	3	Wir {{c1::sagen::sagen}} das ganz ehrlich.	Wir sagen das ganz ehrlich.	
 sagen:Präsens:4	01_Core	sagen	Präsens	4	Ihr {{c1::sagt::sagen}} das ganz ehrlich.	Ihr sagt das ganz ehrlich.	
 sagen:Präsens:5	01_Core	sagen	Präsens	5	Sie {{c1::sagen::sagen}} das ganz ehrlich.	Sie sagen das ganz ehrlich.	Sie = they or formal you.
-sagen:Perfekt:0	01_Core	sagen	Perfekt	0	Ich {{c1::habe::Hilfsverb}} das ganz ehrlich {{c1::gesagt::sagen}}.	Ich habe das ganz ehrlich gesagt.	
+sagen:Perfekt:0	01_Core	sagen	Perfekt	0	Ich {{c1::habe::Hilfsverb}} dir doch Bescheid {{c1::gesagt::sagen}}.	Ich habe dir doch Bescheid gesagt.	
 sagen:Perfekt:1	01_Core	sagen	Perfekt	1	{{c1::Hast::Hilfsverb}} du das ganz ehrlich {{c1::gesagt::sagen}}?	Hast du das ganz ehrlich gesagt?	
 sagen:Perfekt:2	01_Core	sagen	Perfekt	2	Er {{c1::hat::Hilfsverb}} das ganz ehrlich {{c1::gesagt::sagen}}.	Er hat das ganz ehrlich gesagt.	
 sagen:Imperativ:0	01_Core	sagen	Imperativ	0	{{c1::Sag::sagen (du)}} mir die Wahrheit!	Sag mir die Wahrheit!	
 sagen:Imperativ:1	01_Core	sagen	Imperativ	1	{{c1::Sagt::sagen (ihr)}} mir die Wahrheit!	Sagt mir die Wahrheit!	
-sagen:Infinitiv:modal	01_Core	sagen	Infinitiv	modal	Ich möchte das ganz ehrlich {{c1::sagen::Infinitiv}}.	Ich möchte das ganz ehrlich sagen.	
+sagen:Infinitiv:modal	01_Core	sagen	Infinitiv	modal	Ich möchte das ganz ehrlich {{c1::sagen::to say}}.	Ich möchte das ganz ehrlich sagen.	
 müssen:Präsens:0	01_Core	müssen	Präsens	0	Ich {{c1::muss::müssen}} morgen früh aufstehen.	Ich muss morgen früh aufstehen.	
-müssen:Präsens:1	01_Core	müssen	Präsens	1	{{c1::Musst::müssen}} du morgen früh aufstehen?	Musst du morgen früh aufstehen?	
-müssen:Präsens:2	01_Core	müssen	Präsens	2	Er {{c1::muss::müssen}} morgen früh aufstehen.	Er muss morgen früh aufstehen.	
-müssen:Präsens:3	01_Core	müssen	Präsens	3	Wir {{c1::müssen::müssen}} morgen früh aufstehen.	Wir müssen morgen früh aufstehen.	
+müssen:Präsens:1	01_Core	müssen	Präsens	1	{{c1::Musst::müssen}} du morgen arbeiten?	Musst du morgen arbeiten?	
+müssen:Präsens:2	01_Core	müssen	Präsens	2	Sie {{c1::muss::müssen}} noch lernen.	Sie muss noch lernen.	
+müssen:Präsens:3	01_Core	müssen	Präsens	3	Wir {{c1::müssen::müssen}} uns beeilen.	Wir müssen uns beeilen.	
 müssen:Präsens:4	01_Core	müssen	Präsens	4	Ihr {{c1::müsst::müssen}} morgen früh aufstehen.	Ihr müsst morgen früh aufstehen.	
 müssen:Präsens:5	01_Core	müssen	Präsens	5	Sie {{c1::müssen::müssen}} morgen früh aufstehen.	Sie müssen morgen früh aufstehen.	Sie = they or formal you.
 müssen:Perfekt:0	01_Core	müssen	Perfekt	0	Ich {{c1::habe::Hilfsverb}} früh aufstehen {{c1::müssen::müssen}}.	Ich habe früh aufstehen müssen.	Ersatzinfinitiv with a dependent infinitive.
@@ -156,21 +156,21 @@ müssen:Konjunktiv_II:3	01_Core	müssen	Konjunktiv_II	3	Wir {{c1::müssten::müs
 müssen:Konjunktiv_II:4	01_Core	müssen	Konjunktiv_II	4	Ihr {{c1::müsstet::müssen}} dann früher aufstehen.	Ihr müsstet dann früher aufstehen.	
 müssen:Konjunktiv_II:5	01_Core	müssen	Konjunktiv_II	5	Sie {{c1::müssten::müssen}} dann früher aufstehen.	Sie müssten dann früher aufstehen.	
 machen:Präsens:0	01_Core	machen	Präsens	0	Ich {{c1::mache::machen}} die Hausaufgaben.	Ich mache die Hausaufgaben.	
-machen:Präsens:1	01_Core	machen	Präsens	1	{{c1::Machst::machen}} du die Hausaufgaben?	Machst du die Hausaufgaben?	
+machen:Präsens:1	01_Core	machen	Präsens	1	Was {{c1::machst::machen}} du gerade?	Was machst du gerade?	
 machen:Präsens:2	01_Core	machen	Präsens	2	Er {{c1::macht::machen}} die Hausaufgaben.	Er macht die Hausaufgaben.	
-machen:Präsens:3	01_Core	machen	Präsens	3	Wir {{c1::machen::machen}} die Hausaufgaben.	Wir machen die Hausaufgaben.	
+machen:Präsens:3	01_Core	machen	Präsens	3	Wir {{c1::machen::machen}} eine kurze Pause.	Wir machen eine kurze Pause.	
 machen:Präsens:4	01_Core	machen	Präsens	4	Ihr {{c1::macht::machen}} die Hausaufgaben.	Ihr macht die Hausaufgaben.	
 machen:Präsens:5	01_Core	machen	Präsens	5	Sie {{c1::machen::machen}} die Hausaufgaben.	Sie machen die Hausaufgaben.	Sie = they or formal you.
-machen:Perfekt:0	01_Core	machen	Perfekt	0	Ich {{c1::habe::Hilfsverb}} die Hausaufgaben {{c1::gemacht::machen}}.	Ich habe die Hausaufgaben gemacht.	
+machen:Perfekt:0	01_Core	machen	Perfekt	0	Ich {{c1::habe::Hilfsverb}} einen Fehler {{c1::gemacht::machen}}.	Ich habe einen Fehler gemacht.	
 machen:Perfekt:1	01_Core	machen	Perfekt	1	{{c1::Hast::Hilfsverb}} du die Hausaufgaben {{c1::gemacht::machen}}?	Hast du die Hausaufgaben gemacht?	
 machen:Perfekt:2	01_Core	machen	Perfekt	2	Er {{c1::hat::Hilfsverb}} die Hausaufgaben {{c1::gemacht::machen}}.	Er hat die Hausaufgaben gemacht.	
 machen:Imperativ:0	01_Core	machen	Imperativ	0	{{c1::Mach::machen (du)}} dir keinen Stress!	Mach dir keinen Stress!	
 machen:Imperativ:1	01_Core	machen	Imperativ	1	{{c1::Macht::machen (ihr)}} euch keinen Stress!	Macht euch keinen Stress!	
-machen:Infinitiv:modal	01_Core	machen	Infinitiv	modal	Ich möchte die Hausaufgaben {{c1::machen::Infinitiv}}.	Ich möchte die Hausaufgaben machen.	
+machen:Infinitiv:modal	01_Core	machen	Infinitiv	modal	Ich möchte die Hausaufgaben {{c1::machen::to do}}.	Ich möchte die Hausaufgaben machen.	
 gehen:Präsens:0	01_Core	gehen	Präsens	0	Ich {{c1::gehe::gehen}} zu Fuß nach Hause.	Ich gehe zu Fuß nach Hause.	
-gehen:Präsens:1	01_Core	gehen	Präsens	1	{{c1::Gehst::gehen}} du zu Fuß nach Hause?	Gehst du zu Fuß nach Hause?	
-gehen:Präsens:2	01_Core	gehen	Präsens	2	Er {{c1::geht::gehen}} zu Fuß nach Hause.	Er geht zu Fuß nach Hause.	
-gehen:Präsens:3	01_Core	gehen	Präsens	3	Wir {{c1::gehen::gehen}} zu Fuß nach Hause.	Wir gehen zu Fuß nach Hause.	
+gehen:Präsens:1	01_Core	gehen	Präsens	1	{{c1::Gehst::gehen}} du heute ins Fitnessstudio?	Gehst du heute ins Fitnessstudio?	
+gehen:Präsens:2	01_Core	gehen	Präsens	2	Er {{c1::geht::gehen}} gleich los.	Er geht gleich los.	
+gehen:Präsens:3	01_Core	gehen	Präsens	3	Wir {{c1::gehen::gehen}} heute Abend essen.	Wir gehen heute Abend essen.	
 gehen:Präsens:4	01_Core	gehen	Präsens	4	Ihr {{c1::geht::gehen}} zu Fuß nach Hause.	Ihr geht zu Fuß nach Hause.	
 gehen:Präsens:5	01_Core	gehen	Präsens	5	Sie {{c1::gehen::gehen}} zu Fuß nach Hause.	Sie gehen zu Fuß nach Hause.	Sie = they or formal you.
 gehen:Präsens:idiom	01_Core	gehen	Präsens	idiom	Wie {{c1::geht::gehen}} es dir?	Wie geht es dir?	
@@ -187,14 +187,14 @@ gehen:Konjunktiv_II:0	01_Core	gehen	Konjunktiv_II	0	Ich {{c1::ginge::gehen}} lie
 gehen:Konjunktiv_II:1	01_Core	gehen	Konjunktiv_II	1	Du {{c1::gingest::gehen}} lieber nach Hause.	Du gingest lieber nach Hause.	
 gehen:Imperativ:0	01_Core	gehen	Imperativ	0	{{c1::Geh::gehen (du)}} schon mal nach Hause!	Geh schon mal nach Hause!	
 gehen:Imperativ:1	01_Core	gehen	Imperativ	1	{{c1::Geht::gehen (ihr)}} schon mal nach Hause!	Geht schon mal nach Hause!	
-gehen:Infinitiv:modal	01_Core	gehen	Infinitiv	modal	Ich möchte zu Fuß nach Hause {{c1::gehen::Infinitiv}}.	Ich möchte zu Fuß nach Hause gehen.	
+gehen:Infinitiv:modal	01_Core	gehen	Infinitiv	modal	Ich möchte zu Fuß nach Hause {{c1::gehen::to go}}.	Ich möchte zu Fuß nach Hause gehen.	
 kommen:Präsens:0	01_Core	kommen	Präsens	0	Ich {{c1::komme::kommen}} mit dem Bus.	Ich komme mit dem Bus.	
-kommen:Präsens:1	01_Core	kommen	Präsens	1	{{c1::Kommst::kommen}} du mit dem Bus?	Kommst du mit dem Bus?	
-kommen:Präsens:2	01_Core	kommen	Präsens	2	Er {{c1::kommt::kommen}} mit dem Bus.	Er kommt mit dem Bus.	
+kommen:Präsens:1	01_Core	kommen	Präsens	1	Wann {{c1::kommst::kommen}} du nach Hause?	Wann kommst du nach Hause?	
+kommen:Präsens:2	01_Core	kommen	Präsens	2	Sie {{c1::kommt::kommen}} etwas später.	Sie kommt etwas später.	
 kommen:Präsens:3	01_Core	kommen	Präsens	3	Wir {{c1::kommen::kommen}} mit dem Bus.	Wir kommen mit dem Bus.	
 kommen:Präsens:4	01_Core	kommen	Präsens	4	Ihr {{c1::kommt::kommen}} mit dem Bus.	Ihr kommt mit dem Bus.	
 kommen:Präsens:5	01_Core	kommen	Präsens	5	Sie {{c1::kommen::kommen}} mit dem Bus.	Sie kommen mit dem Bus.	Sie = they or formal you.
-kommen:Perfekt:0	01_Core	kommen	Perfekt	0	Ich {{c1::bin::Hilfsverb}} mit dem Bus {{c1::gekommen::kommen}}.	Ich bin mit dem Bus gekommen.	
+kommen:Perfekt:0	01_Core	kommen	Perfekt	0	Ich {{c1::bin::Hilfsverb}} gestern spät nach Hause {{c1::gekommen::kommen}}.	Ich bin gestern spät nach Hause gekommen.	
 kommen:Perfekt:1	01_Core	kommen	Perfekt	1	{{c1::Bist::Hilfsverb}} du mit dem Bus {{c1::gekommen::kommen}}?	Bist du mit dem Bus gekommen?	
 kommen:Perfekt:2	01_Core	kommen	Perfekt	2	Er {{c1::ist::Hilfsverb}} mit dem Bus {{c1::gekommen::kommen}}.	Er ist mit dem Bus gekommen.	
 kommen:Präteritum:0	01_Core	kommen	Präteritum	0	Ich {{c1::kam::kommen}} mit dem Bus.	Ich kam mit dem Bus.	Especially useful with auxiliaries, modals and for narration.
@@ -207,7 +207,7 @@ kommen:Konjunktiv_II:0	01_Core	kommen	Konjunktiv_II	0	Ich {{c1::käme::kommen}} 
 kommen:Konjunktiv_II:1	01_Core	kommen	Konjunktiv_II	1	Du {{c1::kämst::kommen}} gern mit.	Du kämst gern mit.	
 kommen:Imperativ:0	01_Core	kommen	Imperativ	0	{{c1::Komm::kommen (du)}} bitte herein!	Komm bitte herein!	
 kommen:Imperativ:1	01_Core	kommen	Imperativ	1	{{c1::Kommt::kommen (ihr)}} bitte herein!	Kommt bitte herein!	
-kommen:Infinitiv:modal	01_Core	kommen	Infinitiv	modal	Ich möchte mit dem Bus {{c1::kommen::Infinitiv}}.	Ich möchte mit dem Bus kommen.	
+kommen:Infinitiv:modal	01_Core	kommen	Infinitiv	modal	Ich möchte mit dem Bus {{c1::kommen::to come}}.	Ich möchte mit dem Bus kommen.	
 tun:Präsens:0	01_Core	tun	Präsens	0	Ich {{c1::tue::tun}} das Richtige.	Ich tue das Richtige.	
 tun:Präsens:1	01_Core	tun	Präsens	1	{{c1::Tust::tun}} du das Richtige?	Tust du das Richtige?	
 tun:Präsens:2	01_Core	tun	Präsens	2	Er {{c1::tut::tun}} das Richtige.	Er tut das Richtige.	
@@ -241,20 +241,20 @@ sollen:Konjunktiv_II:3	01_Core	sollen	Konjunktiv_II	3	Wir {{c1::sollten::sollen}
 sollen:Konjunktiv_II:4	01_Core	sollen	Konjunktiv_II	4	Ihr {{c1::solltet::sollen}} mehr Wasser trinken.	Ihr solltet mehr Wasser trinken.	
 sollen:Konjunktiv_II:5	01_Core	sollen	Konjunktiv_II	5	Sie {{c1::sollten::sollen}} mehr Wasser trinken.	Sie sollten mehr Wasser trinken.	
 sehen:Präsens:0	01_Core	sehen	Präsens	0	Ich {{c1::sehe::sehen}} den Unterschied.	Ich sehe den Unterschied.	
-sehen:Präsens:1	01_Core	sehen	Präsens	1	{{c1::Siehst::sehen}} du den Unterschied?	Siehst du den Unterschied?	
+sehen:Präsens:1	01_Core	sehen	Präsens	1	{{c1::Siehst::sehen}} du das auch?	Siehst du das auch?	
 sehen:Präsens:2	01_Core	sehen	Präsens	2	Er {{c1::sieht::sehen}} den Unterschied.	Er sieht den Unterschied.	
 sehen:Präsens:3	01_Core	sehen	Präsens	3	Wir {{c1::sehen::sehen}} den Unterschied.	Wir sehen den Unterschied.	
 sehen:Präsens:4	01_Core	sehen	Präsens	4	Ihr {{c1::seht::sehen}} den Unterschied.	Ihr seht den Unterschied.	
 sehen:Präsens:5	01_Core	sehen	Präsens	5	Sie {{c1::sehen::sehen}} den Unterschied.	Sie sehen den Unterschied.	Sie = they or formal you.
-sehen:Perfekt:0	01_Core	sehen	Perfekt	0	Ich {{c1::habe::Hilfsverb}} den Unterschied {{c1::gesehen::sehen}}.	Ich habe den Unterschied gesehen.	
+sehen:Perfekt:0	01_Core	sehen	Perfekt	0	Ich {{c1::habe::Hilfsverb}} den Film schon {{c1::gesehen::sehen}}.	Ich habe den Film schon gesehen.	
 sehen:Perfekt:1	01_Core	sehen	Perfekt	1	{{c1::Hast::Hilfsverb}} du den Unterschied {{c1::gesehen::sehen}}?	Hast du den Unterschied gesehen?	
 sehen:Perfekt:2	01_Core	sehen	Perfekt	2	Er {{c1::hat::Hilfsverb}} den Unterschied {{c1::gesehen::sehen}}.	Er hat den Unterschied gesehen.	
 sehen:Imperativ:0	01_Core	sehen	Imperativ	0	{{c1::Sieh::sehen (du)}} mal!	Sieh mal!	
 sehen:Imperativ:1	01_Core	sehen	Imperativ	1	{{c1::Seht::sehen (ihr)}} mal!	Seht mal!	
-sehen:Infinitiv:modal	01_Core	sehen	Infinitiv	modal	Ich möchte den Unterschied {{c1::sehen::Infinitiv}}.	Ich möchte den Unterschied sehen.	
+sehen:Infinitiv:modal	01_Core	sehen	Infinitiv	modal	Ich kann den Unterschied nicht {{c1::sehen::to see}}.	Ich kann den Unterschied nicht sehen.	
 geben:Präsens:0	01_Core	geben	Präsens	0	Ich {{c1::gebe::geben}} dem Kind einen Apfel.	Ich gebe dem Kind einen Apfel.	
-geben:Präsens:1	01_Core	geben	Präsens	1	{{c1::Gibst::geben}} du dem Kind einen Apfel?	Gibst du dem Kind einen Apfel?	
-geben:Präsens:2	01_Core	geben	Präsens	2	Er {{c1::gibt::geben}} dem Kind einen Apfel.	Er gibt dem Kind einen Apfel.	
+geben:Präsens:1	01_Core	geben	Präsens	1	{{c1::Gibst::geben}} du mir kurz dein Handy?	Gibst du mir kurz dein Handy?	
+geben:Präsens:2	01_Core	geben	Präsens	2	Er {{c1::gibt::geben}} mir Bescheid.	Er gibt mir Bescheid.	
 geben:Präsens:3	01_Core	geben	Präsens	3	Wir {{c1::geben::geben}} dem Kind einen Apfel.	Wir geben dem Kind einen Apfel.	
 geben:Präsens:4	01_Core	geben	Präsens	4	Ihr {{c1::gebt::geben}} dem Kind einen Apfel.	Ihr gebt dem Kind einen Apfel.	
 geben:Präsens:5	01_Core	geben	Präsens	5	Sie {{c1::geben::geben}} dem Kind einen Apfel.	Sie geben dem Kind einen Apfel.	Sie = they or formal you.
@@ -283,8 +283,8 @@ lassen:Perfekt:1	01_Core	lassen	Perfekt	1	{{c1::Hast::Hilfsverb}} du den Schlüs
 lassen:Perfekt:2	01_Core	lassen	Perfekt	2	Er {{c1::hat::Hilfsverb}} den Schlüssel zu Hause {{c1::gelassen::lassen}}.	Er hat den Schlüssel zu Hause gelassen.	
 lassen:Imperativ:0	01_Core	lassen	Imperativ	0	{{c1::Lass::lassen (du)}} die Tür bitte offen!	Lass die Tür bitte offen!	
 lassen:Imperativ:1	01_Core	lassen	Imperativ	1	{{c1::Lasst::lassen (ihr)}} die Tür bitte offen!	Lasst die Tür bitte offen!	
-denken:Präsens:0	01_Core	denken	Präsens	0	Ich {{c1::denke::denken}} an den Termin.	Ich denke an den Termin.	
-denken:Präsens:1	01_Core	denken	Präsens	1	{{c1::Denkst::denken}} du an den Termin?	Denkst du an den Termin?	
+denken:Präsens:0	01_Core	denken	Präsens	0	Ich {{c1::denke::denken}}, das passt so.	Ich denke, das passt so.	
+denken:Präsens:1	01_Core	denken	Präsens	1	Was {{c1::denkst::denken}} du darüber?	Was denkst du darüber?	
 denken:Präsens:2	01_Core	denken	Präsens	2	Er {{c1::denkt::denken}} an den Termin.	Er denkt an den Termin.	
 denken:Präsens:3	01_Core	denken	Präsens	3	Wir {{c1::denken::denken}} an den Termin.	Wir denken an den Termin.	
 denken:Präsens:4	01_Core	denken	Präsens	4	Ihr {{c1::denkt::denken}} an den Termin.	Ihr denkt an den Termin.	
@@ -292,7 +292,7 @@ denken:Präsens:5	01_Core	denken	Präsens	5	Sie {{c1::denken::denken}} an den Te
 denken:Perfekt:0	01_Core	denken	Perfekt	0	Ich {{c1::habe::Hilfsverb}} an den Termin {{c1::gedacht::denken}}.	Ich habe an den Termin gedacht.	
 denken:Perfekt:1	01_Core	denken	Perfekt	1	{{c1::Hast::Hilfsverb}} du an den Termin {{c1::gedacht::denken}}?	Hast du an den Termin gedacht?	
 denken:Perfekt:2	01_Core	denken	Perfekt	2	Er {{c1::hat::Hilfsverb}} an den Termin {{c1::gedacht::denken}}.	Er hat an den Termin gedacht.	
-denken:Präteritum:0	01_Core	denken	Präteritum	0	Ich {{c1::dachte::denken}} an den Termin.	Ich dachte an den Termin.	Especially useful with auxiliaries, modals and for narration.
+denken:Präteritum:0	01_Core	denken	Präteritum	0	Ich {{c1::dachte::denken}}, du wärst schon da.	Ich dachte, du wärst schon da.	Especially useful with auxiliaries, modals and for narration.
 denken:Präteritum:1	01_Core	denken	Präteritum	1	Du {{c1::dachtest::denken}} an den Termin.	Du dachtest an den Termin.	Especially useful with auxiliaries, modals and for narration.
 denken:Präteritum:2	01_Core	denken	Präteritum	2	Er {{c1::dachte::denken}} an den Termin.	Er dachte an den Termin.	Especially useful with auxiliaries, modals and for narration.
 denken:Präteritum:3	01_Core	denken	Präteritum	3	Wir {{c1::dachten::denken}} an den Termin.	Wir dachten an den Termin.	Especially useful with auxiliaries, modals and for narration.
@@ -300,7 +300,7 @@ denken:Präteritum:4	01_Core	denken	Präteritum	4	Ihr {{c1::dachtet::denken}} an
 denken:Präteritum:5	01_Core	denken	Präteritum	5	Sie {{c1::dachten::denken}} an den Termin.	Sie dachten an den Termin.	Especially useful with auxiliaries, modals and for narration.
 denken:Imperativ:0	01_Core	denken	Imperativ	0	{{c1::Denk::denken (du)}} an den Schlüssel!	Denk an den Schlüssel!	
 denken:Imperativ:1	01_Core	denken	Imperativ	1	{{c1::Denkt::denken (ihr)}} an den Schlüssel!	Denkt an den Schlüssel!	
-denken:Infinitiv:modal	01_Core	denken	Infinitiv	modal	Ich möchte an den Termin {{c1::denken::Infinitiv}}.	Ich möchte an den Termin denken.	
+denken:Infinitiv:modal	01_Core	denken	Infinitiv	modal	Du musst an den Termin {{c1::denken::to think}}.	Du musst an den Termin denken.	
 glauben:Präsens:0	01_Core	glauben	Präsens	0	Ich {{c1::glaube::glauben}} das nicht.	Ich glaube das nicht.	
 glauben:Präsens:1	01_Core	glauben	Präsens	1	{{c1::Glaubst::glauben}} du das nicht?	Glaubst du das nicht?	
 glauben:Präsens:2	01_Core	glauben	Präsens	2	Er {{c1::glaubt::glauben}} das nicht.	Er glaubt das nicht.	
@@ -311,8 +311,8 @@ glauben:Perfekt:0	01_Core	glauben	Perfekt	0	Ich {{c1::habe::Hilfsverb}} das nich
 glauben:Perfekt:1	01_Core	glauben	Perfekt	1	{{c1::Hast::Hilfsverb}} du das nicht {{c1::geglaubt::glauben}}?	Hast du das nicht geglaubt?	
 glauben:Perfekt:2	01_Core	glauben	Perfekt	2	Er {{c1::hat::Hilfsverb}} das nicht {{c1::geglaubt::glauben}}.	Er hat das nicht geglaubt.	
 finden:Präsens:0	01_Core	finden	Präsens	0	Ich {{c1::finde::finden}} den Schlüssel.	Ich finde den Schlüssel.	
-finden:Präsens:1	01_Core	finden	Präsens	1	{{c1::Findest::finden}} du den Schlüssel?	Findest du den Schlüssel?	
-finden:Präsens:2	01_Core	finden	Präsens	2	Er {{c1::findet::finden}} den Schlüssel.	Er findet den Schlüssel.	
+finden:Präsens:1	01_Core	finden	Präsens	1	Wie {{c1::findest::finden}} du den Film?	Wie findest du den Film?	
+finden:Präsens:2	01_Core	finden	Präsens	2	Sie {{c1::findet::finden}} die Idee gut.	Sie findet die Idee gut.	
 finden:Präsens:3	01_Core	finden	Präsens	3	Wir {{c1::finden::finden}} den Schlüssel.	Wir finden den Schlüssel.	
 finden:Präsens:4	01_Core	finden	Präsens	4	Ihr {{c1::findet::finden}} den Schlüssel.	Ihr findet den Schlüssel.	
 finden:Präsens:5	01_Core	finden	Präsens	5	Sie {{c1::finden::finden}} den Schlüssel.	Sie finden den Schlüssel.	Sie = they or formal you.
@@ -338,7 +338,7 @@ mögen:Präteritum:2	01_Core	mögen	Präteritum	2	Er {{c1::mochte::mögen}} Scho
 mögen:Präteritum:3	01_Core	mögen	Präteritum	3	Wir {{c1::mochten::mögen}} Schokolade.	Wir mochten Schokolade.	Especially useful with auxiliaries, modals and for narration.
 mögen:Präteritum:4	01_Core	mögen	Präteritum	4	Ihr {{c1::mochtet::mögen}} Schokolade.	Ihr mochtet Schokolade.	Especially useful with auxiliaries, modals and for narration.
 mögen:Präteritum:5	01_Core	mögen	Präteritum	5	Sie {{c1::mochten::mögen}} Schokolade.	Sie mochten Schokolade.	Especially useful with auxiliaries, modals and for narration.
-mögen:Konjunktiv_II:0	01_Core	mögen	Konjunktiv_II	0	Ich {{c1::möchte::mögen}} gern einen Kaffee.	Ich möchte gern einen Kaffee.	
+mögen:Konjunktiv_II:0	01_Core	mögen	Konjunktiv_II	0	Ich {{c1::möchte::mögen}} einen Kaffee, bitte.	Ich möchte einen Kaffee, bitte.	
 mögen:Konjunktiv_II:1	01_Core	mögen	Konjunktiv_II	1	{{c1::Möchtest::mögen}} du noch einen Kaffee?	Möchtest du noch einen Kaffee?	
 mögen:Konjunktiv_II:2	01_Core	mögen	Konjunktiv_II	2	Er {{c1::möchte::mögen}} gern einen Kaffee.	Er möchte gern einen Kaffee.	
 mögen:Konjunktiv_II:3	01_Core	mögen	Konjunktiv_II	3	Wir {{c1::möchten::mögen}} gern einen Kaffee.	Wir möchten gern einen Kaffee.	
@@ -362,17 +362,17 @@ warten:Perfekt:1	01_Core	warten	Perfekt	1	{{c1::Hast::Hilfsverb}} du auf den Bus
 warten:Perfekt:2	01_Core	warten	Perfekt	2	Er {{c1::hat::Hilfsverb}} auf den Bus {{c1::gewartet::warten}}.	Er hat auf den Bus gewartet.	
 warten:Imperativ:0	01_Core	warten	Imperativ	0	{{c1::Warte::warten (du)}} bitte kurz!	Warte bitte kurz!	
 warten:Imperativ:1	01_Core	warten	Imperativ	1	{{c1::Wartet::warten (ihr)}} bitte kurz!	Wartet bitte kurz!	
-warten:Infinitiv:modal	01_Core	warten	Infinitiv	modal	Ich möchte auf den Bus {{c1::warten::Infinitiv}}.	Ich möchte auf den Bus warten.	
-verstehen:Präsens:0	01_Core	verstehen	Präsens	0	Ich {{c1::verstehe::verstehen}} die Frage.	Ich verstehe die Frage.	
+warten:Infinitiv:modal	01_Core	warten	Infinitiv	modal	Ich muss noch auf den Bus {{c1::warten::to wait}}.	Ich muss noch auf den Bus warten.	
+verstehen:Präsens:0	01_Core	verstehen	Präsens	0	Ich {{c1::verstehe::verstehen}} das nicht ganz.	Ich verstehe das nicht ganz.	
 verstehen:Präsens:1	01_Core	verstehen	Präsens	1	{{c1::Verstehst::verstehen}} du die Frage?	Verstehst du die Frage?	
 verstehen:Präsens:2	01_Core	verstehen	Präsens	2	Er {{c1::versteht::verstehen}} die Frage.	Er versteht die Frage.	
 verstehen:Präsens:3	01_Core	verstehen	Präsens	3	Wir {{c1::verstehen::verstehen}} die Frage.	Wir verstehen die Frage.	
 verstehen:Präsens:4	01_Core	verstehen	Präsens	4	Ihr {{c1::versteht::verstehen}} die Frage.	Ihr versteht die Frage.	
 verstehen:Präsens:5	01_Core	verstehen	Präsens	5	Sie {{c1::verstehen::verstehen}} die Frage.	Sie verstehen die Frage.	Sie = they or formal you.
 verstehen:Perfekt:0	01_Core	verstehen	Perfekt	0	Ich {{c1::habe::Hilfsverb}} die Frage {{c1::verstanden::verstehen}}.	Ich habe die Frage verstanden.	
-verstehen:Perfekt:1	01_Core	verstehen	Perfekt	1	{{c1::Hast::Hilfsverb}} du die Frage {{c1::verstanden::verstehen}}?	Hast du die Frage verstanden?	
+verstehen:Perfekt:1	01_Core	verstehen	Perfekt	1	{{c1::Hast::Hilfsverb}} du alles {{c1::verstanden::verstehen}}?	Hast du alles verstanden?	
 verstehen:Perfekt:2	01_Core	verstehen	Perfekt	2	Er {{c1::hat::Hilfsverb}} die Frage {{c1::verstanden::verstehen}}.	Er hat die Frage verstanden.	
-verstehen:Infinitiv:modal	01_Core	verstehen	Infinitiv	modal	Ich möchte die Frage {{c1::verstehen::Infinitiv}}.	Ich möchte die Frage verstehen.	
+verstehen:Infinitiv:modal	01_Core	verstehen	Infinitiv	modal	Ich möchte die Frage {{c1::verstehen::to understand}}.	Ich möchte die Frage verstehen.	
 reden:Präsens:0	01_Core	reden	Präsens	0	Ich {{c1::rede::reden}} mit den Nachbarn.	Ich rede mit den Nachbarn.	
 reden:Präsens:1	01_Core	reden	Präsens	1	{{c1::Redest::reden}} du mit den Nachbarn?	Redest du mit den Nachbarn?	
 reden:Präsens:2	01_Core	reden	Präsens	2	Er {{c1::redet::reden}} mit den Nachbarn.	Er redet mit den Nachbarn.	
@@ -382,7 +382,7 @@ reden:Präsens:5	01_Core	reden	Präsens	5	Sie {{c1::reden::reden}} mit den Nachb
 reden:Perfekt:0	01_Core	reden	Perfekt	0	Ich {{c1::habe::Hilfsverb}} mit den Nachbarn {{c1::geredet::reden}}.	Ich habe mit den Nachbarn geredet.	
 reden:Perfekt:1	01_Core	reden	Perfekt	1	{{c1::Hast::Hilfsverb}} du mit den Nachbarn {{c1::geredet::reden}}?	Hast du mit den Nachbarn geredet?	
 reden:Perfekt:2	01_Core	reden	Perfekt	2	Er {{c1::hat::Hilfsverb}} mit den Nachbarn {{c1::geredet::reden}}.	Er hat mit den Nachbarn geredet.	
-reden:Infinitiv:modal	01_Core	reden	Infinitiv	modal	Ich möchte mit den Nachbarn {{c1::reden::Infinitiv}}.	Ich möchte mit den Nachbarn reden.	
+reden:Infinitiv:modal	01_Core	reden	Infinitiv	modal	Ich möchte mit den Nachbarn {{c1::reden::to talk}}.	Ich möchte mit den Nachbarn reden.	
 bleiben:Präsens:0	01_Core	bleiben	Präsens	0	Ich {{c1::bleibe::bleiben}} noch kurz hier.	Ich bleibe noch kurz hier.	
 bleiben:Präsens:1	01_Core	bleiben	Präsens	1	{{c1::Bleibst::bleiben}} du noch kurz hier?	Bleibst du noch kurz hier?	
 bleiben:Präsens:2	01_Core	bleiben	Präsens	2	Er {{c1::bleibt::bleiben}} noch kurz hier.	Er bleibt noch kurz hier.	
@@ -394,9 +394,9 @@ bleiben:Perfekt:1	01_Core	bleiben	Perfekt	1	{{c1::Bist::Hilfsverb}} du noch kurz
 bleiben:Perfekt:2	01_Core	bleiben	Perfekt	2	Er {{c1::ist::Hilfsverb}} noch kurz hier {{c1::geblieben::bleiben}}.	Er ist noch kurz hier geblieben.	
 bleiben:Imperativ:0	01_Core	bleiben	Imperativ	0	{{c1::Bleib::bleiben (du)}} noch kurz hier!	Bleib noch kurz hier!	
 bleiben:Imperativ:1	01_Core	bleiben	Imperativ	1	{{c1::Bleibt::bleiben (ihr)}} noch kurz hier!	Bleibt noch kurz hier!	
-bleiben:Infinitiv:modal	01_Core	bleiben	Infinitiv	modal	Ich möchte noch kurz hier {{c1::bleiben::Infinitiv}}.	Ich möchte noch kurz hier bleiben.	
-nehmen:Präsens:0	01_Core	nehmen	Präsens	0	Ich {{c1::nehme::nehmen}} den nächsten Bus.	Ich nehme den nächsten Bus.	
-nehmen:Präsens:1	01_Core	nehmen	Präsens	1	{{c1::Nimmst::nehmen}} du den nächsten Bus?	Nimmst du den nächsten Bus?	
+bleiben:Infinitiv:modal	01_Core	bleiben	Infinitiv	modal	Ich möchte noch kurz hier {{c1::bleiben::to stay}}.	Ich möchte noch kurz hier bleiben.	
+nehmen:Präsens:0	01_Core	nehmen	Präsens	0	Ich {{c1::nehme::nehmen}} einen Kaffee, bitte.	Ich nehme einen Kaffee, bitte.	
+nehmen:Präsens:1	01_Core	nehmen	Präsens	1	{{c1::Nimmst::nehmen}} du den Bus oder die Bahn?	Nimmst du den Bus oder die Bahn?	
 nehmen:Präsens:2	01_Core	nehmen	Präsens	2	Er {{c1::nimmt::nehmen}} den nächsten Bus.	Er nimmt den nächsten Bus.	
 nehmen:Präsens:3	01_Core	nehmen	Präsens	3	Wir {{c1::nehmen::nehmen}} den nächsten Bus.	Wir nehmen den nächsten Bus.	
 nehmen:Präsens:4	01_Core	nehmen	Präsens	4	Ihr {{c1::nehmt::nehmen}} den nächsten Bus.	Ihr nehmt den nächsten Bus.	
@@ -406,7 +406,7 @@ nehmen:Perfekt:1	01_Core	nehmen	Perfekt	1	{{c1::Hast::Hilfsverb}} du den nächst
 nehmen:Perfekt:2	01_Core	nehmen	Perfekt	2	Er {{c1::hat::Hilfsverb}} den nächsten Bus {{c1::genommen::nehmen}}.	Er hat den nächsten Bus genommen.	
 nehmen:Imperativ:0	01_Core	nehmen	Imperativ	0	{{c1::Nimm::nehmen (du)}} dir ruhig noch etwas!	Nimm dir ruhig noch etwas!	
 nehmen:Imperativ:1	01_Core	nehmen	Imperativ	1	{{c1::Nehmt::nehmen (ihr)}} euch ruhig noch etwas!	Nehmt euch ruhig noch etwas!	
-nehmen:Infinitiv:modal	01_Core	nehmen	Infinitiv	modal	Ich möchte den nächsten Bus {{c1::nehmen::Infinitiv}}.	Ich möchte den nächsten Bus nehmen.	
+nehmen:Infinitiv:modal	01_Core	nehmen	Infinitiv	modal	Ich möchte den nächsten Bus {{c1::nehmen::to take}}.	Ich möchte den nächsten Bus nehmen.	
 hören:Präsens:0	01_Core	hören	Präsens	0	Ich {{c1::höre::hören}} Musik.	Ich höre Musik.	
 hören:Präsens:1	01_Core	hören	Präsens	1	{{c1::Hörst::hören}} du Musik?	Hörst du Musik?	
 hören:Präsens:2	01_Core	hören	Präsens	2	Er {{c1::hört::hören}} Musik.	Er hört Musik.	
@@ -416,7 +416,7 @@ hören:Präsens:5	01_Core	hören	Präsens	5	Sie {{c1::hören::hören}} Musik.	Si
 hören:Perfekt:0	01_Core	hören	Perfekt	0	Ich {{c1::habe::Hilfsverb}} Musik {{c1::gehört::hören}}.	Ich habe Musik gehört.	
 hören:Perfekt:1	01_Core	hören	Perfekt	1	{{c1::Hast::Hilfsverb}} du Musik {{c1::gehört::hören}}?	Hast du Musik gehört?	
 hören:Perfekt:2	01_Core	hören	Perfekt	2	Er {{c1::hat::Hilfsverb}} Musik {{c1::gehört::hören}}.	Er hat Musik gehört.	
-hören:Infinitiv:modal	01_Core	hören	Infinitiv	modal	Ich möchte Musik {{c1::hören::Infinitiv}}.	Ich möchte Musik hören.	
+hören:Infinitiv:modal	01_Core	hören	Infinitiv	modal	Ich möchte Musik {{c1::hören::to listen}}.	Ich möchte Musik hören.	
 kennen:Präsens:0	01_Core	kennen	Präsens	0	Ich {{c1::kenne::kennen}} die Stadt gut.	Ich kenne die Stadt gut.	
 kennen:Präsens:1	01_Core	kennen	Präsens	1	{{c1::Kennst::kennen}} du die Stadt gut?	Kennst du die Stadt gut?	
 kennen:Präsens:2	01_Core	kennen	Präsens	2	Er {{c1::kennt::kennen}} die Stadt gut.	Er kennt die Stadt gut.	
@@ -434,7 +434,7 @@ helfen:Perfekt:1	01_Core	helfen	Perfekt	1	{{c1::Hast::Hilfsverb}} du den Nachbar
 helfen:Perfekt:2	01_Core	helfen	Perfekt	2	Er {{c1::hat::Hilfsverb}} den Nachbarn {{c1::geholfen::helfen}}.	Er hat den Nachbarn geholfen.	
 helfen:Imperativ:0	01_Core	helfen	Imperativ	0	{{c1::Hilf::helfen (du)}} mir bitte!	Hilf mir bitte!	
 helfen:Imperativ:1	01_Core	helfen	Imperativ	1	{{c1::Helft::helfen (ihr)}} mir bitte!	Helft mir bitte!	
-helfen:Infinitiv:modal	01_Core	helfen	Infinitiv	modal	Ich möchte den Nachbarn {{c1::helfen::Infinitiv}}.	Ich möchte den Nachbarn helfen.	
+helfen:Infinitiv:modal	01_Core	helfen	Infinitiv	modal	Ich möchte den Nachbarn {{c1::helfen::to help}}.	Ich möchte den Nachbarn helfen.	
 bringen:Präsens:0	01_Core	bringen	Präsens	0	Ich {{c1::bringe::bringen}} das Paket zur Post.	Ich bringe das Paket zur Post.	
 bringen:Präsens:1	01_Core	bringen	Präsens	1	{{c1::Bringst::bringen}} du das Paket zur Post?	Bringst du das Paket zur Post?	
 bringen:Präsens:2	01_Core	bringen	Präsens	2	Er {{c1::bringt::bringen}} das Paket zur Post.	Er bringt das Paket zur Post.	
@@ -446,7 +446,7 @@ bringen:Perfekt:1	01_Core	bringen	Perfekt	1	{{c1::Hast::Hilfsverb}} du das Paket
 bringen:Perfekt:2	01_Core	bringen	Perfekt	2	Er {{c1::hat::Hilfsverb}} das Paket zur Post {{c1::gebracht::bringen}}.	Er hat das Paket zur Post gebracht.	
 bringen:Imperativ:0	01_Core	bringen	Imperativ	0	{{c1::Bring::bringen (du)}} mir bitte ein Glas Wasser!	Bring mir bitte ein Glas Wasser!	
 bringen:Imperativ:1	01_Core	bringen	Imperativ	1	{{c1::Bringt::bringen (ihr)}} mir bitte ein Glas Wasser!	Bringt mir bitte ein Glas Wasser!	
-bringen:Infinitiv:modal	01_Core	bringen	Infinitiv	modal	Ich möchte das Paket zur Post {{c1::bringen::Infinitiv}}.	Ich möchte das Paket zur Post bringen.	
+bringen:Infinitiv:modal	01_Core	bringen	Infinitiv	modal	Ich möchte das Paket zur Post {{c1::bringen::to bring}}.	Ich möchte das Paket zur Post bringen.	
 stehen:Präsens:0	01_Core	stehen	Präsens	0	Ich {{c1::stehe::stehen}} vor der Tür.	Ich stehe vor der Tür.	
 stehen:Präsens:1	01_Core	stehen	Präsens	1	{{c1::Stehst::stehen}} du vor der Tür?	Stehst du vor der Tür?	
 stehen:Präsens:2	01_Core	stehen	Präsens	2	Er {{c1::steht::stehen}} vor der Tür.	Er steht vor der Tür.	
@@ -463,7 +463,7 @@ stehen:Präteritum:3	01_Core	stehen	Präteritum	3	Wir {{c1::standen::stehen}} vo
 stehen:Präteritum:4	01_Core	stehen	Präteritum	4	Ihr {{c1::standet::stehen}} vor der Tür.	Ihr standet vor der Tür.	Especially useful with auxiliaries, modals and for narration.
 stehen:Präteritum:5	01_Core	stehen	Präteritum	5	Sie {{c1::standen::stehen}} vor der Tür.	Sie standen vor der Tür.	Especially useful with auxiliaries, modals and for narration.
 sprechen:Präsens:0	01_Core	sprechen	Präsens	0	Ich {{c1::spreche::sprechen}} mit dem Lehrer.	Ich spreche mit dem Lehrer.	
-sprechen:Präsens:1	01_Core	sprechen	Präsens	1	{{c1::Sprichst::sprechen}} du mit dem Lehrer?	Sprichst du mit dem Lehrer?	
+sprechen:Präsens:1	01_Core	sprechen	Präsens	1	{{c1::Sprichst::sprechen}} du auch Englisch?	Sprichst du auch Englisch?	
 sprechen:Präsens:2	01_Core	sprechen	Präsens	2	Er {{c1::spricht::sprechen}} mit dem Lehrer.	Er spricht mit dem Lehrer.	
 sprechen:Präsens:3	01_Core	sprechen	Präsens	3	Wir {{c1::sprechen::sprechen}} mit dem Lehrer.	Wir sprechen mit dem Lehrer.	
 sprechen:Präsens:4	01_Core	sprechen	Präsens	4	Ihr {{c1::sprecht::sprechen}} mit dem Lehrer.	Ihr sprecht mit dem Lehrer.	
@@ -473,7 +473,7 @@ sprechen:Perfekt:1	01_Core	sprechen	Perfekt	1	{{c1::Hast::Hilfsverb}} du mit dem
 sprechen:Perfekt:2	01_Core	sprechen	Perfekt	2	Er {{c1::hat::Hilfsverb}} mit dem Lehrer {{c1::gesprochen::sprechen}}.	Er hat mit dem Lehrer gesprochen.	
 sprechen:Imperativ:0	01_Core	sprechen	Imperativ	0	{{c1::Sprich::sprechen (du)}} bitte etwas langsamer!	Sprich bitte etwas langsamer!	
 sprechen:Imperativ:1	01_Core	sprechen	Imperativ	1	{{c1::Sprecht::sprechen (ihr)}} bitte etwas langsamer!	Sprecht bitte etwas langsamer!	
-sprechen:Infinitiv:modal	01_Core	sprechen	Infinitiv	modal	Ich möchte mit dem Lehrer {{c1::sprechen::Infinitiv}}.	Ich möchte mit dem Lehrer sprechen.	
+sprechen:Infinitiv:modal	01_Core	sprechen	Infinitiv	modal	Ich möchte mit dem Lehrer {{c1::sprechen::to speak}}.	Ich möchte mit dem Lehrer sprechen.	
 passieren:Präsens:2	01_Core	passieren	Präsens	2	Was {{c1::passiert::passieren}}?	Was passiert?	
 passieren:Perfekt:2	01_Core	passieren	Perfekt	2	Was {{c1::ist::Hilfsverb}} {{c1::passiert::passieren}}?	Was ist passiert?	
 dürfen:Präsens:0	01_Core	dürfen	Präsens	0	Ich {{c1::darf::dürfen}} hier parken.	Ich darf hier parken.	
@@ -514,7 +514,7 @@ halten:Perfekt:1	01_Core	halten	Perfekt	1	{{c1::Hast::Hilfsverb}} du die Tür of
 halten:Perfekt:2	01_Core	halten	Perfekt	2	Er {{c1::hat::Hilfsverb}} die Tür offen {{c1::gehalten::halten}}.	Er hat die Tür offen gehalten.	
 halten:Imperativ:0	01_Core	halten	Imperativ	0	{{c1::Halt::halten (du)}} bitte die Tür offen!	Halt bitte die Tür offen!	
 halten:Imperativ:1	01_Core	halten	Imperativ	1	{{c1::Haltet::halten (ihr)}} bitte die Tür offen!	Haltet bitte die Tür offen!	
-halten:Infinitiv:modal	01_Core	halten	Infinitiv	modal	Ich möchte die Tür offen {{c1::halten::Infinitiv}}.	Ich möchte die Tür offen halten.	
+halten:Infinitiv:modal	01_Core	halten	Infinitiv	modal	Kannst du bitte die Tür offen {{c1::halten::to hold}}?	Kannst du bitte die Tür offen halten?	
 versuchen:Präsens:0	01_Core	versuchen	Präsens	0	Ich {{c1::versuche::versuchen}} es noch einmal.	Ich versuche es noch einmal.	
 versuchen:Präsens:1	01_Core	versuchen	Präsens	1	{{c1::Versuchst::versuchen}} du es noch einmal?	Versuchst du es noch einmal?	
 versuchen:Präsens:2	01_Core	versuchen	Präsens	2	Er {{c1::versucht::versuchen}} es noch einmal.	Er versucht es noch einmal.	
@@ -526,7 +526,7 @@ versuchen:Perfekt:1	01_Core	versuchen	Perfekt	1	{{c1::Hast::Hilfsverb}} du es no
 versuchen:Perfekt:2	01_Core	versuchen	Perfekt	2	Er {{c1::hat::Hilfsverb}} es noch einmal {{c1::versucht::versuchen}}.	Er hat es noch einmal versucht.	
 versuchen:Imperativ:0	01_Core	versuchen	Imperativ	0	{{c1::Versuch::versuchen (du)}} es noch einmal!	Versuch es noch einmal!	
 versuchen:Imperativ:1	01_Core	versuchen	Imperativ	1	{{c1::Versucht::versuchen (ihr)}} es noch einmal!	Versucht es noch einmal!	
-versuchen:Infinitiv:modal	01_Core	versuchen	Infinitiv	modal	Ich möchte es noch einmal {{c1::versuchen::Infinitiv}}.	Ich möchte es noch einmal versuchen.	
+versuchen:Infinitiv:modal	01_Core	versuchen	Infinitiv	modal	Ich möchte es noch einmal {{c1::versuchen::to try}}.	Ich möchte es noch einmal versuchen.	
 versuchen:Infinitiv_mit_zu:zu	01_Core	versuchen	Infinitiv_mit_zu	zu	Ich versuche, pünktlich {{c1::zu kommen::kommen}}.	Ich versuche, pünktlich zu kommen.	
 aussehen:Präsens:0	01_Core	aussehen	Präsens	0	Ich {{c1::sehe::aussehen}} gut aus.	Ich sehe gut aus.	
 aussehen:Präsens:1	01_Core	aussehen	Präsens	1	{{c1::Siehst::aussehen}} du gut aus?	Siehst du gut aus?	
@@ -546,7 +546,7 @@ fragen:Präsens:5	01_Core	fragen	Präsens	5	Sie {{c1::fragen::fragen}} nach dem 
 fragen:Perfekt:0	01_Core	fragen	Perfekt	0	Ich {{c1::habe::Hilfsverb}} nach dem Weg {{c1::gefragt::fragen}}.	Ich habe nach dem Weg gefragt.	
 fragen:Perfekt:1	01_Core	fragen	Perfekt	1	{{c1::Hast::Hilfsverb}} du nach dem Weg {{c1::gefragt::fragen}}?	Hast du nach dem Weg gefragt?	
 fragen:Perfekt:2	01_Core	fragen	Perfekt	2	Er {{c1::hat::Hilfsverb}} nach dem Weg {{c1::gefragt::fragen}}.	Er hat nach dem Weg gefragt.	
-fragen:Infinitiv:modal	01_Core	fragen	Infinitiv	modal	Ich möchte nach dem Weg {{c1::fragen::Infinitiv}}.	Ich möchte nach dem Weg fragen.	
+fragen:Infinitiv:modal	01_Core	fragen	Infinitiv	modal	Ich möchte nach dem Weg {{c1::fragen::to ask}}.	Ich möchte nach dem Weg fragen.	
 fahren:Präsens:0	01_Core	fahren	Präsens	0	Ich {{c1::fahre::fahren}} mit dem Zug nach München.	Ich fahre mit dem Zug nach München.	
 fahren:Präsens:1	01_Core	fahren	Präsens	1	{{c1::Fährst::fahren}} du mit dem Zug nach München?	Fährst du mit dem Zug nach München?	
 fahren:Präsens:2	01_Core	fahren	Präsens	2	Er {{c1::fährt::fahren}} mit dem Zug nach München.	Er fährt mit dem Zug nach München.	
@@ -558,7 +558,7 @@ fahren:Perfekt:1	01_Core	fahren	Perfekt	1	{{c1::Bist::Hilfsverb}} du mit dem Zug
 fahren:Perfekt:2	01_Core	fahren	Perfekt	2	Er {{c1::ist::Hilfsverb}} mit dem Zug nach München {{c1::gefahren::fahren}}.	Er ist mit dem Zug nach München gefahren.	
 fahren:Imperativ:0	01_Core	fahren	Imperativ	0	{{c1::Fahr::fahren (du)}} vorsichtig!	Fahr vorsichtig!	
 fahren:Imperativ:1	01_Core	fahren	Imperativ	1	{{c1::Fahrt::fahren (ihr)}} vorsichtig!	Fahrt vorsichtig!	
-fahren:Infinitiv:modal	01_Core	fahren	Infinitiv	modal	Ich möchte mit dem Zug nach München {{c1::fahren::Infinitiv}}.	Ich möchte mit dem Zug nach München fahren.	
+fahren:Infinitiv:modal	01_Core	fahren	Infinitiv	modal	Ich möchte mit dem Zug nach München {{c1::fahren::to go by vehicle}}.	Ich möchte mit dem Zug nach München fahren.	
 erzählen:Präsens:0	01_Core	erzählen	Präsens	0	Ich {{c1::erzähle::erzählen}} eine Geschichte.	Ich erzähle eine Geschichte.	
 erzählen:Präsens:1	01_Core	erzählen	Präsens	1	{{c1::Erzählst::erzählen}} du eine Geschichte?	Erzählst du eine Geschichte?	
 erzählen:Präsens:2	01_Core	erzählen	Präsens	2	Er {{c1::erzählt::erzählen}} eine Geschichte.	Er erzählt eine Geschichte.	
@@ -570,7 +570,7 @@ erzählen:Perfekt:1	01_Core	erzählen	Perfekt	1	{{c1::Hast::Hilfsverb}} du eine 
 erzählen:Perfekt:2	01_Core	erzählen	Perfekt	2	Er {{c1::hat::Hilfsverb}} eine Geschichte {{c1::erzählt::erzählen}}.	Er hat eine Geschichte erzählt.	
 erzählen:Imperativ:0	01_Core	erzählen	Imperativ	0	{{c1::Erzähl::erzählen (du)}} mir mehr!	Erzähl mir mehr!	
 erzählen:Imperativ:1	01_Core	erzählen	Imperativ	1	{{c1::Erzählt::erzählen (ihr)}} mir mehr!	Erzählt mir mehr!	
-erzählen:Infinitiv:modal	01_Core	erzählen	Infinitiv	modal	Ich möchte eine Geschichte {{c1::erzählen::Infinitiv}}.	Ich möchte eine Geschichte erzählen.	
+erzählen:Infinitiv:modal	01_Core	erzählen	Infinitiv	modal	Ich möchte eine Geschichte {{c1::erzählen::to tell}}.	Ich möchte eine Geschichte erzählen.	
 bekommen:Präsens:0	01_Core	bekommen	Präsens	0	Ich {{c1::bekomme::bekommen}} eine Nachricht.	Ich bekomme eine Nachricht.	
 bekommen:Präsens:1	01_Core	bekommen	Präsens	1	{{c1::Bekommst::bekommen}} du eine Nachricht?	Bekommst du eine Nachricht?	
 bekommen:Präsens:2	01_Core	bekommen	Präsens	2	Er {{c1::bekommt::bekommen}} eine Nachricht.	Er bekommt eine Nachricht.	
@@ -595,7 +595,7 @@ arbeiten:Präsens:5	01_Core	arbeiten	Präsens	5	Sie {{c1::arbeiten::arbeiten}} i
 arbeiten:Perfekt:0	01_Core	arbeiten	Perfekt	0	Ich {{c1::habe::Hilfsverb}} im Büro {{c1::gearbeitet::arbeiten}}.	Ich habe im Büro gearbeitet.	
 arbeiten:Perfekt:1	01_Core	arbeiten	Perfekt	1	{{c1::Hast::Hilfsverb}} du im Büro {{c1::gearbeitet::arbeiten}}?	Hast du im Büro gearbeitet?	
 arbeiten:Perfekt:2	01_Core	arbeiten	Perfekt	2	Er {{c1::hat::Hilfsverb}} im Büro {{c1::gearbeitet::arbeiten}}.	Er hat im Büro gearbeitet.	
-arbeiten:Infinitiv:modal	01_Core	arbeiten	Infinitiv	modal	Ich möchte im Büro {{c1::arbeiten::Infinitiv}}.	Ich möchte im Büro arbeiten.	
+arbeiten:Infinitiv:modal	01_Core	arbeiten	Infinitiv	modal	Ich möchte im Büro {{c1::arbeiten::to work}}.	Ich möchte im Büro arbeiten.	
 suchen:Präsens:0	01_Core	suchen	Präsens	0	Ich {{c1::suche::suchen}} eine Wohnung.	Ich suche eine Wohnung.	
 suchen:Präsens:1	01_Core	suchen	Präsens	1	{{c1::Suchst::suchen}} du eine Wohnung?	Suchst du eine Wohnung?	
 suchen:Präsens:2	01_Core	suchen	Präsens	2	Er {{c1::sucht::suchen}} eine Wohnung.	Er sucht eine Wohnung.	
@@ -605,7 +605,7 @@ suchen:Präsens:5	01_Core	suchen	Präsens	5	Sie {{c1::suchen::suchen}} eine Wohn
 suchen:Perfekt:0	01_Core	suchen	Perfekt	0	Ich {{c1::habe::Hilfsverb}} eine Wohnung {{c1::gesucht::suchen}}.	Ich habe eine Wohnung gesucht.	
 suchen:Perfekt:1	01_Core	suchen	Perfekt	1	{{c1::Hast::Hilfsverb}} du eine Wohnung {{c1::gesucht::suchen}}?	Hast du eine Wohnung gesucht?	
 suchen:Perfekt:2	01_Core	suchen	Perfekt	2	Er {{c1::hat::Hilfsverb}} eine Wohnung {{c1::gesucht::suchen}}.	Er hat eine Wohnung gesucht.	
-suchen:Infinitiv:modal	01_Core	suchen	Infinitiv	modal	Ich möchte eine Wohnung {{c1::suchen::Infinitiv}}.	Ich möchte eine Wohnung suchen.	
+suchen:Infinitiv:modal	01_Core	suchen	Infinitiv	modal	Ich möchte eine Wohnung {{c1::suchen::to look for}}.	Ich möchte eine Wohnung suchen.	
 leben:Präsens:0	01_Core	leben	Präsens	0	Ich {{c1::lebe::leben}} in Deutschland.	Ich lebe in Deutschland.	
 leben:Präsens:1	01_Core	leben	Präsens	1	{{c1::Lebst::leben}} du in Deutschland?	Lebst du in Deutschland?	
 leben:Präsens:2	01_Core	leben	Präsens	2	Er {{c1::lebt::leben}} in Deutschland.	Er lebt in Deutschland.	
@@ -615,7 +615,7 @@ leben:Präsens:5	01_Core	leben	Präsens	5	Sie {{c1::leben::leben}} in Deutschlan
 leben:Perfekt:0	01_Core	leben	Perfekt	0	Ich {{c1::habe::Hilfsverb}} in Deutschland {{c1::gelebt::leben}}.	Ich habe in Deutschland gelebt.	
 leben:Perfekt:1	01_Core	leben	Perfekt	1	{{c1::Hast::Hilfsverb}} du in Deutschland {{c1::gelebt::leben}}?	Hast du in Deutschland gelebt?	
 leben:Perfekt:2	01_Core	leben	Perfekt	2	Er {{c1::hat::Hilfsverb}} in Deutschland {{c1::gelebt::leben}}.	Er hat in Deutschland gelebt.	
-leben:Infinitiv:modal	01_Core	leben	Infinitiv	modal	Ich möchte in Deutschland {{c1::leben::Infinitiv}}.	Ich möchte in Deutschland leben.	
+leben:Infinitiv:modal	01_Core	leben	Infinitiv	modal	Ich möchte in Deutschland {{c1::leben::to live}}.	Ich möchte in Deutschland leben.	
 laufen:Präsens:0	01_Core	laufen	Präsens	0	Ich {{c1::laufe::laufen}} zur Haltestelle.	Ich laufe zur Haltestelle.	
 laufen:Präsens:1	01_Core	laufen	Präsens	1	{{c1::Läufst::laufen}} du zur Haltestelle?	Läufst du zur Haltestelle?	
 laufen:Präsens:2	01_Core	laufen	Präsens	2	Er {{c1::läuft::laufen}} zur Haltestelle.	Er läuft zur Haltestelle.	
@@ -627,7 +627,7 @@ laufen:Perfekt:1	01_Core	laufen	Perfekt	1	{{c1::Bist::Hilfsverb}} du zur Haltest
 laufen:Perfekt:2	01_Core	laufen	Perfekt	2	Er {{c1::ist::Hilfsverb}} zur Haltestelle {{c1::gelaufen::laufen}}.	Er ist zur Haltestelle gelaufen.	
 laufen:Imperativ:0	01_Core	laufen	Imperativ	0	{{c1::Lauf::laufen (du)}} nicht so schnell!	Lauf nicht so schnell!	
 laufen:Imperativ:1	01_Core	laufen	Imperativ	1	{{c1::Lauft::laufen (ihr)}} nicht so schnell!	Lauft nicht so schnell!	
-laufen:Infinitiv:modal	01_Core	laufen	Infinitiv	modal	Ich möchte zur Haltestelle {{c1::laufen::Infinitiv}}.	Ich möchte zur Haltestelle laufen.	
+laufen:Infinitiv:modal	01_Core	laufen	Infinitiv	modal	Ich möchte zur Haltestelle {{c1::laufen::to run}}.	Ich möchte zur Haltestelle laufen.	
 spielen:Präsens:0	01_Core	spielen	Präsens	0	Ich {{c1::spiele::spielen}} Gitarre.	Ich spiele Gitarre.	
 spielen:Präsens:1	01_Core	spielen	Präsens	1	{{c1::Spielst::spielen}} du Gitarre?	Spielst du Gitarre?	
 spielen:Präsens:2	01_Core	spielen	Präsens	2	Er {{c1::spielt::spielen}} Gitarre.	Er spielt Gitarre.	
@@ -637,7 +637,7 @@ spielen:Präsens:5	01_Core	spielen	Präsens	5	Sie {{c1::spielen::spielen}} Gitar
 spielen:Perfekt:0	01_Core	spielen	Perfekt	0	Ich {{c1::habe::Hilfsverb}} Gitarre {{c1::gespielt::spielen}}.	Ich habe Gitarre gespielt.	
 spielen:Perfekt:1	01_Core	spielen	Perfekt	1	{{c1::Hast::Hilfsverb}} du Gitarre {{c1::gespielt::spielen}}?	Hast du Gitarre gespielt?	
 spielen:Perfekt:2	01_Core	spielen	Perfekt	2	Er {{c1::hat::Hilfsverb}} Gitarre {{c1::gespielt::spielen}}.	Er hat Gitarre gespielt.	
-spielen:Infinitiv:modal	01_Core	spielen	Infinitiv	modal	Ich möchte Gitarre {{c1::spielen::Infinitiv}}.	Ich möchte Gitarre spielen.	
+spielen:Infinitiv:modal	01_Core	spielen	Infinitiv	modal	Ich möchte Gitarre {{c1::spielen::to play}}.	Ich möchte Gitarre spielen.	
 vergessen:Infinitiv_mit_zu:zu	01_Core	vergessen	Infinitiv_mit_zu	zu	Ich habe vergessen, dich {{c1::anzurufen::anrufen}}.	Ich habe vergessen, dich anzurufen.	
 anfangen:Infinitiv_mit_zu:zu	01_Core	anfangen	Infinitiv_mit_zu	zu	Es ist Zeit, {{c1::anzufangen::anfangen}}.	Es ist Zeit, anzufangen.	
 gefallen:Präsens:idiom	01_Core	gefallen	Präsens	idiom	Das {{c1::gefällt::gefallen}} mir.	Das gefällt mir.	
@@ -658,7 +658,7 @@ anrufen:Präsens:2	02_Everyday	anrufen	Präsens	2	Er {{c1::ruft::anrufen}} den A
 anrufen:Perfekt:0	02_Everyday	anrufen	Perfekt	0	Ich {{c1::habe::Hilfsverb}} den Arzt {{c1::angerufen::anrufen}}.	Ich habe den Arzt angerufen.	
 anrufen:Perfekt:2	02_Everyday	anrufen	Perfekt	2	Er {{c1::hat::Hilfsverb}} den Arzt {{c1::angerufen::anrufen}}.	Er hat den Arzt angerufen.	
 anrufen:Imperativ:0	02_Everyday	anrufen	Imperativ	0	{{c1::Ruf::anrufen (du)}} mich später an!	Ruf mich später an!	
-anrufen:Infinitiv:modal	02_Everyday	anrufen	Infinitiv	modal	Ich möchte den Arzt {{c1::anrufen::Infinitiv}}.	Ich möchte den Arzt anrufen.	Separable prefix stays attached in the infinitive.
+anrufen:Infinitiv:modal	02_Everyday	anrufen	Infinitiv	modal	Ich möchte den Arzt {{c1::anrufen::to phone}}.	Ich möchte den Arzt anrufen.	Separable prefix stays attached in the infinitive.
 treffen:Präsens:0	02_Everyday	treffen	Präsens	0	Ich {{c1::treffe::treffen}} einen Freund.	Ich treffe einen Freund.	
 treffen:Präsens:1	02_Everyday	treffen	Präsens	1	{{c1::Triffst::treffen}} du einen Freund?	Triffst du einen Freund?	
 treffen:Präsens:2	02_Everyday	treffen	Präsens	2	Er {{c1::trifft::treffen}} einen Freund.	Er trifft einen Freund.	
@@ -670,20 +670,20 @@ zeigen:Präsens:2	02_Everyday	zeigen	Präsens	2	Er {{c1::zeigt::zeigen}} dem Kin
 zeigen:Perfekt:0	02_Everyday	zeigen	Perfekt	0	Ich {{c1::habe::Hilfsverb}} dem Kind den Weg {{c1::gezeigt::zeigen}}.	Ich habe dem Kind den Weg gezeigt.	
 zeigen:Perfekt:2	02_Everyday	zeigen	Perfekt	2	Er {{c1::hat::Hilfsverb}} dem Kind den Weg {{c1::gezeigt::zeigen}}.	Er hat dem Kind den Weg gezeigt.	
 zeigen:Imperativ:0	02_Everyday	zeigen	Imperativ	0	{{c1::Zeig::zeigen (du)}} mir das bitte!	Zeig mir das bitte!	
-zeigen:Infinitiv:modal	02_Everyday	zeigen	Infinitiv	modal	Ich möchte dem Kind den Weg {{c1::zeigen::Infinitiv}}.	Ich möchte dem Kind den Weg zeigen.	
+zeigen:Infinitiv:modal	02_Everyday	zeigen	Infinitiv	modal	Ich möchte dem Kind den Weg {{c1::zeigen::to show}}.	Ich möchte dem Kind den Weg zeigen.	
 holen:Präsens:0	02_Everyday	holen	Präsens	0	Ich {{c1::hole::holen}} das Paket.	Ich hole das Paket.	
 holen:Präsens:1	02_Everyday	holen	Präsens	1	{{c1::Holst::holen}} du das Paket?	Holst du das Paket?	
 holen:Präsens:2	02_Everyday	holen	Präsens	2	Er {{c1::holt::holen}} das Paket.	Er holt das Paket.	
 holen:Perfekt:0	02_Everyday	holen	Perfekt	0	Ich {{c1::habe::Hilfsverb}} das Paket {{c1::geholt::holen}}.	Ich habe das Paket geholt.	
 holen:Perfekt:2	02_Everyday	holen	Perfekt	2	Er {{c1::hat::Hilfsverb}} das Paket {{c1::geholt::holen}}.	Er hat das Paket geholt.	
 holen:Imperativ:0	02_Everyday	holen	Imperativ	0	{{c1::Hol::holen (du)}} mir bitte Wasser!	Hol mir bitte Wasser!	
-holen:Infinitiv:modal	02_Everyday	holen	Infinitiv	modal	Ich möchte das Paket {{c1::holen::Infinitiv}}.	Ich möchte das Paket holen.	
+holen:Infinitiv:modal	02_Everyday	holen	Infinitiv	modal	Ich möchte das Paket {{c1::holen::to fetch}}.	Ich möchte das Paket holen.	
 meinen:Präsens:0	02_Everyday	meinen	Präsens	0	Ich {{c1::meine::meinen}} das ernst.	Ich meine das ernst.	
 meinen:Präsens:1	02_Everyday	meinen	Präsens	1	{{c1::Meinst::meinen}} du das ernst?	Meinst du das ernst?	
 meinen:Präsens:2	02_Everyday	meinen	Präsens	2	Er {{c1::meint::meinen}} das ernst.	Er meint das ernst.	
 meinen:Perfekt:0	02_Everyday	meinen	Perfekt	0	Ich {{c1::habe::Hilfsverb}} das ernst {{c1::gemeint::meinen}}.	Ich habe das ernst gemeint.	
 meinen:Perfekt:2	02_Everyday	meinen	Perfekt	2	Er {{c1::hat::Hilfsverb}} das ernst {{c1::gemeint::meinen}}.	Er hat das ernst gemeint.	
-meinen:Infinitiv:modal	02_Everyday	meinen	Infinitiv	modal	Ich möchte das ernst {{c1::meinen::Infinitiv}}.	Ich möchte das ernst meinen.	
+meinen:Infinitiv:modal	02_Everyday	meinen	Infinitiv	modal	Wie soll ich das {{c1::meinen::to mean}}?	Wie soll ich das meinen?	
 verlieren:Präsens:0	02_Everyday	verlieren	Präsens	0	Ich {{c1::verliere::verlieren}} das Spiel.	Ich verliere das Spiel.	
 verlieren:Präsens:1	02_Everyday	verlieren	Präsens	1	{{c1::Verlierst::verlieren}} du das Spiel?	Verlierst du das Spiel?	
 verlieren:Präsens:2	02_Everyday	verlieren	Präsens	2	Er {{c1::verliert::verlieren}} das Spiel.	Er verliert das Spiel.	
@@ -696,7 +696,7 @@ aufhören:Präsens:2	02_Everyday	aufhören	Präsens	2	Er {{c1::hört::aufhören}
 aufhören:Perfekt:0	02_Everyday	aufhören	Perfekt	0	Ich {{c1::habe::Hilfsverb}} mit der Arbeit {{c1::aufgehört::aufhören}}.	Ich habe mit der Arbeit aufgehört.	
 aufhören:Perfekt:2	02_Everyday	aufhören	Perfekt	2	Er {{c1::hat::Hilfsverb}} mit der Arbeit {{c1::aufgehört::aufhören}}.	Er hat mit der Arbeit aufgehört.	
 aufhören:Imperativ:0	02_Everyday	aufhören	Imperativ	0	{{c1::Hör::aufhören (du)}} bitte damit auf!	Hör bitte damit auf!	
-aufhören:Infinitiv:modal	02_Everyday	aufhören	Infinitiv	modal	Ich möchte mit der Arbeit {{c1::aufhören::Infinitiv}}.	Ich möchte mit der Arbeit aufhören.	Separable prefix stays attached in the infinitive.
+aufhören:Infinitiv:modal	02_Everyday	aufhören	Infinitiv	modal	Ich möchte mit der Arbeit {{c1::aufhören::to stop}}.	Ich möchte mit der Arbeit aufhören.	Separable prefix stays attached in the infinitive.
 schaffen:Präsens:0	02_Everyday	schaffen	Präsens	0	Ich {{c1::schaffe::schaffen}} das auch allein.	Ich schaffe das auch allein.	
 schaffen:Präsens:1	02_Everyday	schaffen	Präsens	1	{{c1::Schaffst::schaffen}} du das auch allein?	Schaffst du das auch allein?	
 schaffen:Präsens:2	02_Everyday	schaffen	Präsens	2	Er {{c1::schafft::schaffen}} das auch allein.	Er schafft das auch allein.	
@@ -720,14 +720,14 @@ essen:Präsens:2	02_Everyday	essen	Präsens	2	Er {{c1::isst::essen}} eine Pizza.
 essen:Perfekt:0	02_Everyday	essen	Perfekt	0	Ich {{c1::habe::Hilfsverb}} eine Pizza {{c1::gegessen::essen}}.	Ich habe eine Pizza gegessen.	
 essen:Perfekt:2	02_Everyday	essen	Perfekt	2	Er {{c1::hat::Hilfsverb}} eine Pizza {{c1::gegessen::essen}}.	Er hat eine Pizza gegessen.	
 essen:Imperativ:0	02_Everyday	essen	Imperativ	0	{{c1::Iss::essen (du)}} noch etwas!	Iss noch etwas!	
-essen:Infinitiv:modal	02_Everyday	essen	Infinitiv	modal	Ich möchte eine Pizza {{c1::essen::Infinitiv}}.	Ich möchte eine Pizza essen.	
+essen:Infinitiv:modal	02_Everyday	essen	Infinitiv	modal	Ich möchte eine Pizza {{c1::essen::to eat}}.	Ich möchte eine Pizza essen.	
 schlafen:Präsens:0	02_Everyday	schlafen	Präsens	0	Ich {{c1::schlafe::schlafen}} sehr gut.	Ich schlafe sehr gut.	
 schlafen:Präsens:1	02_Everyday	schlafen	Präsens	1	{{c1::Schläfst::schlafen}} du sehr gut?	Schläfst du sehr gut?	
 schlafen:Präsens:2	02_Everyday	schlafen	Präsens	2	Er {{c1::schläft::schlafen}} sehr gut.	Er schläft sehr gut.	
 schlafen:Perfekt:0	02_Everyday	schlafen	Perfekt	0	Ich {{c1::habe::Hilfsverb}} sehr gut {{c1::geschlafen::schlafen}}.	Ich habe sehr gut geschlafen.	
 schlafen:Perfekt:2	02_Everyday	schlafen	Perfekt	2	Er {{c1::hat::Hilfsverb}} sehr gut {{c1::geschlafen::schlafen}}.	Er hat sehr gut geschlafen.	
 schlafen:Imperativ:0	02_Everyday	schlafen	Imperativ	0	{{c1::Schlaf::schlafen (du)}} gut!	Schlaf gut!	
-schlafen:Infinitiv:modal	02_Everyday	schlafen	Infinitiv	modal	Ich möchte sehr gut {{c1::schlafen::Infinitiv}}.	Ich möchte sehr gut schlafen.	
+schlafen:Infinitiv:modal	02_Everyday	schlafen	Infinitiv	modal	Ich möchte sehr gut {{c1::schlafen::to sleep}}.	Ich möchte sehr gut schlafen.	
 nennen:Präsens:0	02_Everyday	nennen	Präsens	0	Ich {{c1::nenne::nennen}} ein konkretes Beispiel.	Ich nenne ein konkretes Beispiel.	
 nennen:Präsens:1	02_Everyday	nennen	Präsens	1	{{c1::Nennst::nennen}} du ein konkretes Beispiel?	Nennst du ein konkretes Beispiel?	
 nennen:Präsens:2	02_Everyday	nennen	Präsens	2	Er {{c1::nennt::nennen}} ein konkretes Beispiel.	Er nennt ein konkretes Beispiel.	
@@ -740,19 +740,19 @@ anfangen:Präsens:2	02_Everyday	anfangen	Präsens	2	Er {{c1::fängt::anfangen}} 
 anfangen:Perfekt:0	02_Everyday	anfangen	Perfekt	0	Ich {{c1::habe::Hilfsverb}} mit der Arbeit {{c1::angefangen::anfangen}}.	Ich habe mit der Arbeit angefangen.	
 anfangen:Perfekt:2	02_Everyday	anfangen	Perfekt	2	Er {{c1::hat::Hilfsverb}} mit der Arbeit {{c1::angefangen::anfangen}}.	Er hat mit der Arbeit angefangen.	
 anfangen:Imperativ:0	02_Everyday	anfangen	Imperativ	0	{{c1::Fang::anfangen (du)}} endlich an!	Fang endlich an!	
-anfangen:Infinitiv:modal	02_Everyday	anfangen	Infinitiv	modal	Ich möchte mit der Arbeit {{c1::anfangen::Infinitiv}}.	Ich möchte mit der Arbeit anfangen.	Separable prefix stays attached in the infinitive.
+anfangen:Infinitiv:modal	02_Everyday	anfangen	Infinitiv	modal	Ich möchte mit der Arbeit {{c1::anfangen::to start}}.	Ich möchte mit der Arbeit anfangen.	Separable prefix stays attached in the infinitive.
 schicken:Präsens:0	02_Everyday	schicken	Präsens	0	Ich {{c1::schicke::schicken}} eine E-Mail.	Ich schicke eine E-Mail.	
 schicken:Präsens:1	02_Everyday	schicken	Präsens	1	{{c1::Schickst::schicken}} du eine E-Mail?	Schickst du eine E-Mail?	
 schicken:Präsens:2	02_Everyday	schicken	Präsens	2	Er {{c1::schickt::schicken}} eine E-Mail.	Er schickt eine E-Mail.	
 schicken:Perfekt:0	02_Everyday	schicken	Perfekt	0	Ich {{c1::habe::Hilfsverb}} eine E-Mail {{c1::geschickt::schicken}}.	Ich habe eine E-Mail geschickt.	
 schicken:Perfekt:2	02_Everyday	schicken	Perfekt	2	Er {{c1::hat::Hilfsverb}} eine E-Mail {{c1::geschickt::schicken}}.	Er hat eine E-Mail geschickt.	
-schicken:Infinitiv:modal	02_Everyday	schicken	Infinitiv	modal	Ich möchte eine E-Mail {{c1::schicken::Infinitiv}}.	Ich möchte eine E-Mail schicken.	
+schicken:Infinitiv:modal	02_Everyday	schicken	Infinitiv	modal	Ich möchte eine E-Mail {{c1::schicken::to send}}.	Ich möchte eine E-Mail schicken.	
 stellen:Präsens:0	02_Everyday	stellen	Präsens	0	Ich {{c1::stelle::stellen}} den Stuhl ans Fenster.	Ich stelle den Stuhl ans Fenster.	
 stellen:Präsens:1	02_Everyday	stellen	Präsens	1	{{c1::Stellst::stellen}} du den Stuhl ans Fenster?	Stellst du den Stuhl ans Fenster?	
 stellen:Präsens:2	02_Everyday	stellen	Präsens	2	Er {{c1::stellt::stellen}} den Stuhl ans Fenster.	Er stellt den Stuhl ans Fenster.	
 stellen:Perfekt:0	02_Everyday	stellen	Perfekt	0	Ich {{c1::habe::Hilfsverb}} den Stuhl ans Fenster {{c1::gestellt::stellen}}.	Ich habe den Stuhl ans Fenster gestellt.	
 stellen:Perfekt:2	02_Everyday	stellen	Perfekt	2	Er {{c1::hat::Hilfsverb}} den Stuhl ans Fenster {{c1::gestellt::stellen}}.	Er hat den Stuhl ans Fenster gestellt.	
-stellen:Infinitiv:modal	02_Everyday	stellen	Infinitiv	modal	Ich möchte den Stuhl ans Fenster {{c1::stellen::Infinitiv}}.	Ich möchte den Stuhl ans Fenster stellen.	
+stellen:Infinitiv:modal	02_Everyday	stellen	Infinitiv	modal	Ich möchte den Stuhl ans Fenster {{c1::stellen::to place upright}}.	Ich möchte den Stuhl ans Fenster stellen.	
 verschwinden:Präsens:2	02_Everyday	verschwinden	Präsens	2	Das Fahrrad {{c1::verschwindet::verschwinden}} spurlos.	Das Fahrrad verschwindet spurlos.	
 verschwinden:Perfekt:2	02_Everyday	verschwinden	Perfekt	2	Das Fahrrad {{c1::ist::Hilfsverb}} spurlos {{c1::verschwunden::verschwinden}}.	Das Fahrrad ist spurlos verschwunden.	
 hoffen:Präsens:0	02_Everyday	hoffen	Präsens	0	Ich {{c1::hoffe::hoffen}} auf gutes Wetter.	Ich hoffe auf gutes Wetter.	
@@ -760,39 +760,39 @@ hoffen:Präsens:1	02_Everyday	hoffen	Präsens	1	{{c1::Hoffst::hoffen}} du auf gu
 hoffen:Präsens:2	02_Everyday	hoffen	Präsens	2	Er {{c1::hofft::hoffen}} auf gutes Wetter.	Er hofft auf gutes Wetter.	
 hoffen:Perfekt:0	02_Everyday	hoffen	Perfekt	0	Ich {{c1::habe::Hilfsverb}} auf gutes Wetter {{c1::gehofft::hoffen}}.	Ich habe auf gutes Wetter gehofft.	
 hoffen:Perfekt:2	02_Everyday	hoffen	Perfekt	2	Er {{c1::hat::Hilfsverb}} auf gutes Wetter {{c1::gehofft::hoffen}}.	Er hat auf gutes Wetter gehofft.	
-hoffen:Infinitiv:modal	02_Everyday	hoffen	Infinitiv	modal	Ich möchte auf gutes Wetter {{c1::hoffen::Infinitiv}}.	Ich möchte auf gutes Wetter hoffen.	
+hoffen:Infinitiv:modal	02_Everyday	hoffen	Infinitiv	modal	Wir können nur auf gutes Wetter {{c1::hoffen::to hope}}.	Wir können nur auf gutes Wetter hoffen.	
 trinken:Präsens:0	02_Everyday	trinken	Präsens	0	Ich {{c1::trinke::trinken}} ein Glas Wasser.	Ich trinke ein Glas Wasser.	
 trinken:Präsens:1	02_Everyday	trinken	Präsens	1	{{c1::Trinkst::trinken}} du ein Glas Wasser?	Trinkst du ein Glas Wasser?	
 trinken:Präsens:2	02_Everyday	trinken	Präsens	2	Er {{c1::trinkt::trinken}} ein Glas Wasser.	Er trinkt ein Glas Wasser.	
 trinken:Perfekt:0	02_Everyday	trinken	Perfekt	0	Ich {{c1::habe::Hilfsverb}} ein Glas Wasser {{c1::getrunken::trinken}}.	Ich habe ein Glas Wasser getrunken.	
 trinken:Perfekt:2	02_Everyday	trinken	Perfekt	2	Er {{c1::hat::Hilfsverb}} ein Glas Wasser {{c1::getrunken::trinken}}.	Er hat ein Glas Wasser getrunken.	
 trinken:Imperativ:0	02_Everyday	trinken	Imperativ	0	{{c1::Trink::trinken (du)}} mehr Wasser!	Trink mehr Wasser!	
-trinken:Infinitiv:modal	02_Everyday	trinken	Infinitiv	modal	Ich möchte ein Glas Wasser {{c1::trinken::Infinitiv}}.	Ich möchte ein Glas Wasser trinken.	
+trinken:Infinitiv:modal	02_Everyday	trinken	Infinitiv	modal	Ich möchte ein Glas Wasser {{c1::trinken::to drink}}.	Ich möchte ein Glas Wasser trinken.	
 schreiben:Präsens:0	02_Everyday	schreiben	Präsens	0	Ich {{c1::schreibe::schreiben}} eine Nachricht.	Ich schreibe eine Nachricht.	
 schreiben:Präsens:1	02_Everyday	schreiben	Präsens	1	{{c1::Schreibst::schreiben}} du eine Nachricht?	Schreibst du eine Nachricht?	
 schreiben:Präsens:2	02_Everyday	schreiben	Präsens	2	Er {{c1::schreibt::schreiben}} eine Nachricht.	Er schreibt eine Nachricht.	
 schreiben:Perfekt:0	02_Everyday	schreiben	Perfekt	0	Ich {{c1::habe::Hilfsverb}} eine Nachricht {{c1::geschrieben::schreiben}}.	Ich habe eine Nachricht geschrieben.	
 schreiben:Perfekt:2	02_Everyday	schreiben	Perfekt	2	Er {{c1::hat::Hilfsverb}} eine Nachricht {{c1::geschrieben::schreiben}}.	Er hat eine Nachricht geschrieben.	
 schreiben:Imperativ:0	02_Everyday	schreiben	Imperativ	0	{{c1::Schreib::schreiben (du)}} mir später!	Schreib mir später!	
-schreiben:Infinitiv:modal	02_Everyday	schreiben	Infinitiv	modal	Ich möchte eine Nachricht {{c1::schreiben::Infinitiv}}.	Ich möchte eine Nachricht schreiben.	
+schreiben:Infinitiv:modal	02_Everyday	schreiben	Infinitiv	modal	Ich möchte eine Nachricht {{c1::schreiben::to write}}.	Ich möchte eine Nachricht schreiben.	
 schauen:Präsens:0	02_Everyday	schauen	Präsens	0	Ich {{c1::schaue::schauen}} aus dem Fenster.	Ich schaue aus dem Fenster.	
 schauen:Präsens:1	02_Everyday	schauen	Präsens	1	{{c1::Schaust::schauen}} du aus dem Fenster?	Schaust du aus dem Fenster?	
 schauen:Präsens:2	02_Everyday	schauen	Präsens	2	Er {{c1::schaut::schauen}} aus dem Fenster.	Er schaut aus dem Fenster.	
 schauen:Perfekt:0	02_Everyday	schauen	Perfekt	0	Ich {{c1::habe::Hilfsverb}} aus dem Fenster {{c1::geschaut::schauen}}.	Ich habe aus dem Fenster geschaut.	
 schauen:Perfekt:2	02_Everyday	schauen	Perfekt	2	Er {{c1::hat::Hilfsverb}} aus dem Fenster {{c1::geschaut::schauen}}.	Er hat aus dem Fenster geschaut.	
-schauen:Infinitiv:modal	02_Everyday	schauen	Infinitiv	modal	Ich möchte aus dem Fenster {{c1::schauen::Infinitiv}}.	Ich möchte aus dem Fenster schauen.	
+schauen:Infinitiv:modal	02_Everyday	schauen	Infinitiv	modal	Ich möchte aus dem Fenster {{c1::schauen::to look}}.	Ich möchte aus dem Fenster schauen.	
 verlassen:Präsens:0	02_Everyday	verlassen	Präsens	0	Ich {{c1::verlasse::verlassen}} das Haus.	Ich verlasse das Haus.	
 verlassen:Präsens:1	02_Everyday	verlassen	Präsens	1	{{c1::Verlässt::verlassen}} du das Haus?	Verlässt du das Haus?	
 verlassen:Präsens:2	02_Everyday	verlassen	Präsens	2	Er {{c1::verlässt::verlassen}} das Haus.	Er verlässt das Haus.	
 verlassen:Perfekt:0	02_Everyday	verlassen	Perfekt	0	Ich {{c1::habe::Hilfsverb}} das Haus {{c1::verlassen::verlassen}}.	Ich habe das Haus verlassen.	
 verlassen:Perfekt:2	02_Everyday	verlassen	Perfekt	2	Er {{c1::hat::Hilfsverb}} das Haus {{c1::verlassen::verlassen}}.	Er hat das Haus verlassen.	
-verlassen:Infinitiv:modal	02_Everyday	verlassen	Infinitiv	modal	Ich möchte das Haus {{c1::verlassen::Infinitiv}}.	Ich möchte das Haus verlassen.	
+verlassen:Infinitiv:modal	02_Everyday	verlassen	Infinitiv	modal	Ich möchte das Haus {{c1::verlassen::to leave}}.	Ich möchte das Haus verlassen.	
 ziehen:Präsens:0	02_Everyday	ziehen	Präsens	0	Ich {{c1::ziehe::ziehen}} nach Augsburg.	Ich ziehe nach Augsburg.	
 ziehen:Präsens:1	02_Everyday	ziehen	Präsens	1	{{c1::Ziehst::ziehen}} du nach Augsburg?	Ziehst du nach Augsburg?	
 ziehen:Präsens:2	02_Everyday	ziehen	Präsens	2	Er {{c1::zieht::ziehen}} nach Augsburg.	Er zieht nach Augsburg.	
 ziehen:Perfekt:0	02_Everyday	ziehen	Perfekt	0	Ich {{c1::bin::Hilfsverb}} nach Augsburg {{c1::gezogen::ziehen}}.	Ich bin nach Augsburg gezogen.	
 ziehen:Perfekt:2	02_Everyday	ziehen	Perfekt	2	Er {{c1::ist::Hilfsverb}} nach Augsburg {{c1::gezogen::ziehen}}.	Er ist nach Augsburg gezogen.	
-ziehen:Infinitiv:modal	02_Everyday	ziehen	Infinitiv	modal	Ich möchte nach Augsburg {{c1::ziehen::Infinitiv}}.	Ich möchte nach Augsburg ziehen.	
+ziehen:Infinitiv:modal	02_Everyday	ziehen	Infinitiv	modal	Ich möchte nach Augsburg {{c1::ziehen::to move house}}.	Ich möchte nach Augsburg ziehen.	
 sitzen:Präsens:0	02_Everyday	sitzen	Präsens	0	Ich {{c1::sitze::sitzen}} am Fenster.	Ich sitze am Fenster.	
 sitzen:Präsens:1	02_Everyday	sitzen	Präsens	1	{{c1::Sitzt::sitzen}} du am Fenster?	Sitzt du am Fenster?	
 sitzen:Präsens:2	02_Everyday	sitzen	Präsens	2	Er {{c1::sitzt::sitzen}} am Fenster.	Er sitzt am Fenster.	
@@ -806,19 +806,19 @@ tragen:Präsens:1	02_Everyday	tragen	Präsens	1	{{c1::Trägst::tragen}} du eine 
 tragen:Präsens:2	02_Everyday	tragen	Präsens	2	Er {{c1::trägt::tragen}} eine schwarze Jacke.	Er trägt eine schwarze Jacke.	
 tragen:Perfekt:0	02_Everyday	tragen	Perfekt	0	Ich {{c1::habe::Hilfsverb}} eine schwarze Jacke {{c1::getragen::tragen}}.	Ich habe eine schwarze Jacke getragen.	
 tragen:Perfekt:2	02_Everyday	tragen	Perfekt	2	Er {{c1::hat::Hilfsverb}} eine schwarze Jacke {{c1::getragen::tragen}}.	Er hat eine schwarze Jacke getragen.	
-tragen:Infinitiv:modal	02_Everyday	tragen	Infinitiv	modal	Ich möchte eine schwarze Jacke {{c1::tragen::Infinitiv}}.	Ich möchte eine schwarze Jacke tragen.	
+tragen:Infinitiv:modal	02_Everyday	tragen	Infinitiv	modal	Ich möchte eine schwarze Jacke {{c1::tragen::to wear}}.	Ich möchte eine schwarze Jacke tragen.	
 kaufen:Präsens:0	02_Everyday	kaufen	Präsens	0	Ich {{c1::kaufe::kaufen}} Brot.	Ich kaufe Brot.	
 kaufen:Präsens:1	02_Everyday	kaufen	Präsens	1	{{c1::Kaufst::kaufen}} du Brot?	Kaufst du Brot?	
 kaufen:Präsens:2	02_Everyday	kaufen	Präsens	2	Er {{c1::kauft::kaufen}} Brot.	Er kauft Brot.	
 kaufen:Perfekt:0	02_Everyday	kaufen	Perfekt	0	Ich {{c1::habe::Hilfsverb}} Brot {{c1::gekauft::kaufen}}.	Ich habe Brot gekauft.	
 kaufen:Perfekt:2	02_Everyday	kaufen	Perfekt	2	Er {{c1::hat::Hilfsverb}} Brot {{c1::gekauft::kaufen}}.	Er hat Brot gekauft.	
-kaufen:Infinitiv:modal	02_Everyday	kaufen	Infinitiv	modal	Ich möchte Brot {{c1::kaufen::Infinitiv}}.	Ich möchte Brot kaufen.	
+kaufen:Infinitiv:modal	02_Everyday	kaufen	Infinitiv	modal	Ich möchte Brot {{c1::kaufen::to buy}}.	Ich möchte Brot kaufen.	
 lernen:Präsens:0	02_Everyday	lernen	Präsens	0	Ich {{c1::lerne::lernen}} Deutsch.	Ich lerne Deutsch.	
 lernen:Präsens:1	02_Everyday	lernen	Präsens	1	{{c1::Lernst::lernen}} du Deutsch?	Lernst du Deutsch?	
 lernen:Präsens:2	02_Everyday	lernen	Präsens	2	Er {{c1::lernt::lernen}} Deutsch.	Er lernt Deutsch.	
 lernen:Perfekt:0	02_Everyday	lernen	Perfekt	0	Ich {{c1::habe::Hilfsverb}} Deutsch {{c1::gelernt::lernen}}.	Ich habe Deutsch gelernt.	
 lernen:Perfekt:2	02_Everyday	lernen	Perfekt	2	Er {{c1::hat::Hilfsverb}} Deutsch {{c1::gelernt::lernen}}.	Er hat Deutsch gelernt.	
-lernen:Infinitiv:modal	02_Everyday	lernen	Infinitiv	modal	Ich möchte Deutsch {{c1::lernen::Infinitiv}}.	Ich möchte Deutsch lernen.	
+lernen:Infinitiv:modal	02_Everyday	lernen	Infinitiv	modal	Ich möchte Deutsch {{c1::lernen::to learn}}.	Ich möchte Deutsch lernen.	
 scheinen:Präsens:2	02_Everyday	scheinen	Präsens	2	Die Sonne {{c1::scheint::scheinen}} durch das Fenster.	Die Sonne scheint durch das Fenster.	
 lesen:Präsens:0	02_Everyday	lesen	Präsens	0	Ich {{c1::lese::lesen}} die Nachricht.	Ich lese die Nachricht.	
 lesen:Präsens:1	02_Everyday	lesen	Präsens	1	{{c1::Liest::lesen}} du die Nachricht?	Liest du die Nachricht?	
@@ -826,13 +826,13 @@ lesen:Präsens:2	02_Everyday	lesen	Präsens	2	Er {{c1::liest::lesen}} die Nachri
 lesen:Perfekt:0	02_Everyday	lesen	Perfekt	0	Ich {{c1::habe::Hilfsverb}} die Nachricht {{c1::gelesen::lesen}}.	Ich habe die Nachricht gelesen.	
 lesen:Perfekt:2	02_Everyday	lesen	Perfekt	2	Er {{c1::hat::Hilfsverb}} die Nachricht {{c1::gelesen::lesen}}.	Er hat die Nachricht gelesen.	
 lesen:Imperativ:0	02_Everyday	lesen	Imperativ	0	{{c1::Lies::lesen (du)}} das bitte laut!	Lies das bitte laut!	
-lesen:Infinitiv:modal	02_Everyday	lesen	Infinitiv	modal	Ich möchte die Nachricht {{c1::lesen::Infinitiv}}.	Ich möchte die Nachricht lesen.	
+lesen:Infinitiv:modal	02_Everyday	lesen	Infinitiv	modal	Ich möchte die Nachricht {{c1::lesen::to read}}.	Ich möchte die Nachricht lesen.	
 gewinnen:Präsens:0	02_Everyday	gewinnen	Präsens	0	Ich {{c1::gewinne::gewinnen}} das Spiel.	Ich gewinne das Spiel.	
 gewinnen:Präsens:1	02_Everyday	gewinnen	Präsens	1	{{c1::Gewinnst::gewinnen}} du das Spiel?	Gewinnst du das Spiel?	
 gewinnen:Präsens:2	02_Everyday	gewinnen	Präsens	2	Er {{c1::gewinnt::gewinnen}} das Spiel.	Er gewinnt das Spiel.	
 gewinnen:Perfekt:0	02_Everyday	gewinnen	Perfekt	0	Ich {{c1::habe::Hilfsverb}} das Spiel {{c1::gewonnen::gewinnen}}.	Ich habe das Spiel gewonnen.	
 gewinnen:Perfekt:2	02_Everyday	gewinnen	Perfekt	2	Er {{c1::hat::Hilfsverb}} das Spiel {{c1::gewonnen::gewinnen}}.	Er hat das Spiel gewonnen.	
-gewinnen:Infinitiv:modal	02_Everyday	gewinnen	Infinitiv	modal	Ich möchte das Spiel {{c1::gewinnen::Infinitiv}}.	Ich möchte das Spiel gewinnen.	
+gewinnen:Infinitiv:modal	02_Everyday	gewinnen	Infinitiv	modal	Ich möchte das Spiel {{c1::gewinnen::to win}}.	Ich möchte das Spiel gewinnen.	
 versprechen:Präsens:0	02_Everyday	versprechen	Präsens	0	Ich {{c1::verspreche::versprechen}} das dem Kind.	Ich verspreche das dem Kind.	
 versprechen:Präsens:1	02_Everyday	versprechen	Präsens	1	{{c1::Versprichst::versprechen}} du das dem Kind?	Versprichst du das dem Kind?	
 versprechen:Präsens:2	02_Everyday	versprechen	Präsens	2	Er {{c1::verspricht::versprechen}} das dem Kind.	Er verspricht das dem Kind.	
@@ -844,101 +844,101 @@ aufpassen:Präsens:2	02_Everyday	aufpassen	Präsens	2	Er {{c1::passt::aufpassen}
 aufpassen:Perfekt:0	02_Everyday	aufpassen	Perfekt	0	Ich {{c1::habe::Hilfsverb}} auf die Tasche {{c1::aufgepasst::aufpassen}}.	Ich habe auf die Tasche aufgepasst.	
 aufpassen:Perfekt:2	02_Everyday	aufpassen	Perfekt	2	Er {{c1::hat::Hilfsverb}} auf die Tasche {{c1::aufgepasst::aufpassen}}.	Er hat auf die Tasche aufgepasst.	
 aufpassen:Imperativ:0	02_Everyday	aufpassen	Imperativ	0	{{c1::Pass::aufpassen (du)}} gut auf!	Pass gut auf!	
-aufpassen:Infinitiv:modal	02_Everyday	aufpassen	Infinitiv	modal	Ich möchte auf die Tasche {{c1::aufpassen::Infinitiv}}.	Ich möchte auf die Tasche aufpassen.	Separable prefix stays attached in the infinitive.
+aufpassen:Infinitiv:modal	02_Everyday	aufpassen	Infinitiv	modal	Ich möchte auf die Tasche {{c1::aufpassen::to watch out}}.	Ich möchte auf die Tasche aufpassen.	Separable prefix stays attached in the infinitive.
 zuhören:Präsens:0	02_Everyday	zuhören	Präsens	0	Ich {{c1::höre::zuhören}} dem Lehrer zu.	Ich höre dem Lehrer zu.	
 zuhören:Präsens:1	02_Everyday	zuhören	Präsens	1	{{c1::Hörst::zuhören}} du dem Lehrer zu?	Hörst du dem Lehrer zu?	
 zuhören:Präsens:2	02_Everyday	zuhören	Präsens	2	Er {{c1::hört::zuhören}} dem Lehrer zu.	Er hört dem Lehrer zu.	
 zuhören:Perfekt:0	02_Everyday	zuhören	Perfekt	0	Ich {{c1::habe::Hilfsverb}} dem Lehrer {{c1::zugehört::zuhören}}.	Ich habe dem Lehrer zugehört.	
 zuhören:Perfekt:2	02_Everyday	zuhören	Perfekt	2	Er {{c1::hat::Hilfsverb}} dem Lehrer {{c1::zugehört::zuhören}}.	Er hat dem Lehrer zugehört.	
 zuhören:Imperativ:0	02_Everyday	zuhören	Imperativ	0	{{c1::Hör::zuhören (du)}} mir bitte zu!	Hör mir bitte zu!	
-zuhören:Infinitiv:modal	02_Everyday	zuhören	Infinitiv	modal	Ich möchte dem Lehrer {{c1::zuhören::Infinitiv}}.	Ich möchte dem Lehrer zuhören.	Separable prefix stays attached in the infinitive.
+zuhören:Infinitiv:modal	02_Everyday	zuhören	Infinitiv	modal	Ich möchte dem Lehrer {{c1::zuhören::to listen attentively}}.	Ich möchte dem Lehrer zuhören.	Separable prefix stays attached in the infinitive.
 aufstehen:Präsens:0	02_Everyday	aufstehen	Präsens	0	Ich {{c1::stehe::aufstehen}} früh auf.	Ich stehe früh auf.	
 aufstehen:Präsens:1	02_Everyday	aufstehen	Präsens	1	{{c1::Stehst::aufstehen}} du früh auf?	Stehst du früh auf?	
 aufstehen:Präsens:2	02_Everyday	aufstehen	Präsens	2	Er {{c1::steht::aufstehen}} früh auf.	Er steht früh auf.	
 aufstehen:Perfekt:0	02_Everyday	aufstehen	Perfekt	0	Ich {{c1::bin::Hilfsverb}} früh {{c1::aufgestanden::aufstehen}}.	Ich bin früh aufgestanden.	
 aufstehen:Perfekt:2	02_Everyday	aufstehen	Perfekt	2	Er {{c1::ist::Hilfsverb}} früh {{c1::aufgestanden::aufstehen}}.	Er ist früh aufgestanden.	
 aufstehen:Imperativ:0	02_Everyday	aufstehen	Imperativ	0	{{c1::Steh::aufstehen (du)}} bitte auf!	Steh bitte auf!	
-aufstehen:Infinitiv:modal	02_Everyday	aufstehen	Infinitiv	modal	Ich möchte früh {{c1::aufstehen::Infinitiv}}.	Ich möchte früh aufstehen.	Separable prefix stays attached in the infinitive.
+aufstehen:Infinitiv:modal	02_Everyday	aufstehen	Infinitiv	modal	Ich möchte früh {{c1::aufstehen::to get up}}.	Ich möchte früh aufstehen.	Separable prefix stays attached in the infinitive.
 mitkommen:Präsens:0	02_Everyday	mitkommen	Präsens	0	Ich {{c1::komme::mitkommen}} heute Abend mit.	Ich komme heute Abend mit.	
 mitkommen:Präsens:1	02_Everyday	mitkommen	Präsens	1	{{c1::Kommst::mitkommen}} du heute Abend mit?	Kommst du heute Abend mit?	
 mitkommen:Präsens:2	02_Everyday	mitkommen	Präsens	2	Er {{c1::kommt::mitkommen}} heute Abend mit.	Er kommt heute Abend mit.	
 mitkommen:Perfekt:0	02_Everyday	mitkommen	Perfekt	0	Ich {{c1::bin::Hilfsverb}} heute Abend {{c1::mitgekommen::mitkommen}}.	Ich bin heute Abend mitgekommen.	
 mitkommen:Perfekt:2	02_Everyday	mitkommen	Perfekt	2	Er {{c1::ist::Hilfsverb}} heute Abend {{c1::mitgekommen::mitkommen}}.	Er ist heute Abend mitgekommen.	
 mitkommen:Imperativ:0	02_Everyday	mitkommen	Imperativ	0	{{c1::Komm::mitkommen (du)}} doch mit!	Komm doch mit!	
-mitkommen:Infinitiv:modal	02_Everyday	mitkommen	Infinitiv	modal	Ich möchte heute Abend {{c1::mitkommen::Infinitiv}}.	Ich möchte heute Abend mitkommen.	Separable prefix stays attached in the infinitive.
+mitkommen:Infinitiv:modal	02_Everyday	mitkommen	Infinitiv	modal	Ich möchte heute Abend {{c1::mitkommen::to come along}}.	Ich möchte heute Abend mitkommen.	Separable prefix stays attached in the infinitive.
 bezahlen:Präsens:0	02_Everyday	bezahlen	Präsens	0	Ich {{c1::bezahle::bezahlen}} die Rechnung.	Ich bezahle die Rechnung.	
 bezahlen:Präsens:1	02_Everyday	bezahlen	Präsens	1	{{c1::Bezahlst::bezahlen}} du die Rechnung?	Bezahlst du die Rechnung?	
 bezahlen:Präsens:2	02_Everyday	bezahlen	Präsens	2	Er {{c1::bezahlt::bezahlen}} die Rechnung.	Er bezahlt die Rechnung.	
 bezahlen:Perfekt:0	02_Everyday	bezahlen	Perfekt	0	Ich {{c1::habe::Hilfsverb}} die Rechnung {{c1::bezahlt::bezahlen}}.	Ich habe die Rechnung bezahlt.	
 bezahlen:Perfekt:2	02_Everyday	bezahlen	Perfekt	2	Er {{c1::hat::Hilfsverb}} die Rechnung {{c1::bezahlt::bezahlen}}.	Er hat die Rechnung bezahlt.	
-bezahlen:Infinitiv:modal	02_Everyday	bezahlen	Infinitiv	modal	Ich möchte die Rechnung {{c1::bezahlen::Infinitiv}}.	Ich möchte die Rechnung bezahlen.	
+bezahlen:Infinitiv:modal	02_Everyday	bezahlen	Infinitiv	modal	Ich möchte die Rechnung {{c1::bezahlen::to pay}}.	Ich möchte die Rechnung bezahlen.	
 studieren:Präsens:0	02_Everyday	studieren	Präsens	0	Ich {{c1::studiere::studieren}} in Augsburg.	Ich studiere in Augsburg.	
 studieren:Präsens:1	02_Everyday	studieren	Präsens	1	{{c1::Studierst::studieren}} du in Augsburg?	Studierst du in Augsburg?	
 studieren:Präsens:2	02_Everyday	studieren	Präsens	2	Er {{c1::studiert::studieren}} in Augsburg.	Er studiert in Augsburg.	
 studieren:Perfekt:0	02_Everyday	studieren	Perfekt	0	Ich {{c1::habe::Hilfsverb}} in Augsburg {{c1::studiert::studieren}}.	Ich habe in Augsburg studiert.	
 studieren:Perfekt:2	02_Everyday	studieren	Perfekt	2	Er {{c1::hat::Hilfsverb}} in Augsburg {{c1::studiert::studieren}}.	Er hat in Augsburg studiert.	
-studieren:Infinitiv:modal	02_Everyday	studieren	Infinitiv	modal	Ich möchte in Augsburg {{c1::studieren::Infinitiv}}.	Ich möchte in Augsburg studieren.	
+studieren:Infinitiv:modal	02_Everyday	studieren	Infinitiv	modal	Ich möchte in Augsburg {{c1::studieren::to study at university}}.	Ich möchte in Augsburg studieren.	
 wohnen:Präsens:0	02_Everyday	wohnen	Präsens	0	Ich {{c1::wohne::wohnen}} in der Stadt.	Ich wohne in der Stadt.	
 wohnen:Präsens:1	02_Everyday	wohnen	Präsens	1	{{c1::Wohnst::wohnen}} du in der Stadt?	Wohnst du in der Stadt?	
 wohnen:Präsens:2	02_Everyday	wohnen	Präsens	2	Er {{c1::wohnt::wohnen}} in der Stadt.	Er wohnt in der Stadt.	
 wohnen:Perfekt:0	02_Everyday	wohnen	Perfekt	0	Ich {{c1::habe::Hilfsverb}} in der Stadt {{c1::gewohnt::wohnen}}.	Ich habe in der Stadt gewohnt.	
 wohnen:Perfekt:2	02_Everyday	wohnen	Perfekt	2	Er {{c1::hat::Hilfsverb}} in der Stadt {{c1::gewohnt::wohnen}}.	Er hat in der Stadt gewohnt.	
-wohnen:Infinitiv:modal	02_Everyday	wohnen	Infinitiv	modal	Ich möchte in der Stadt {{c1::wohnen::Infinitiv}}.	Ich möchte in der Stadt wohnen.	
+wohnen:Infinitiv:modal	02_Everyday	wohnen	Infinitiv	modal	Ich möchte in der Stadt {{c1::wohnen::to reside}}.	Ich möchte in der Stadt wohnen.	
 kochen:Präsens:0	02_Everyday	kochen	Präsens	0	Ich {{c1::koche::kochen}} eine Suppe.	Ich koche eine Suppe.	
 kochen:Präsens:1	02_Everyday	kochen	Präsens	1	{{c1::Kochst::kochen}} du eine Suppe?	Kochst du eine Suppe?	
 kochen:Präsens:2	02_Everyday	kochen	Präsens	2	Er {{c1::kocht::kochen}} eine Suppe.	Er kocht eine Suppe.	
 kochen:Perfekt:0	02_Everyday	kochen	Perfekt	0	Ich {{c1::habe::Hilfsverb}} eine Suppe {{c1::gekocht::kochen}}.	Ich habe eine Suppe gekocht.	
 kochen:Perfekt:2	02_Everyday	kochen	Perfekt	2	Er {{c1::hat::Hilfsverb}} eine Suppe {{c1::gekocht::kochen}}.	Er hat eine Suppe gekocht.	
-kochen:Infinitiv:modal	02_Everyday	kochen	Infinitiv	modal	Ich möchte eine Suppe {{c1::kochen::Infinitiv}}.	Ich möchte eine Suppe kochen.	
+kochen:Infinitiv:modal	02_Everyday	kochen	Infinitiv	modal	Ich möchte eine Suppe {{c1::kochen::to cook}}.	Ich möchte eine Suppe kochen.	
 bestellen:Präsens:0	02_Everyday	bestellen	Präsens	0	Ich {{c1::bestelle::bestellen}} eine Pizza.	Ich bestelle eine Pizza.	
 bestellen:Präsens:1	02_Everyday	bestellen	Präsens	1	{{c1::Bestellst::bestellen}} du eine Pizza?	Bestellst du eine Pizza?	
 bestellen:Präsens:2	02_Everyday	bestellen	Präsens	2	Er {{c1::bestellt::bestellen}} eine Pizza.	Er bestellt eine Pizza.	
 bestellen:Perfekt:0	02_Everyday	bestellen	Perfekt	0	Ich {{c1::habe::Hilfsverb}} eine Pizza {{c1::bestellt::bestellen}}.	Ich habe eine Pizza bestellt.	
 bestellen:Perfekt:2	02_Everyday	bestellen	Perfekt	2	Er {{c1::hat::Hilfsverb}} eine Pizza {{c1::bestellt::bestellen}}.	Er hat eine Pizza bestellt.	
-bestellen:Infinitiv:modal	02_Everyday	bestellen	Infinitiv	modal	Ich möchte eine Pizza {{c1::bestellen::Infinitiv}}.	Ich möchte eine Pizza bestellen.	
+bestellen:Infinitiv:modal	02_Everyday	bestellen	Infinitiv	modal	Ich möchte eine Pizza {{c1::bestellen::to order}}.	Ich möchte eine Pizza bestellen.	
 erklären:Präsens:0	02_Everyday	erklären	Präsens	0	Ich {{c1::erkläre::erklären}} die Aufgabe.	Ich erkläre die Aufgabe.	
 erklären:Präsens:1	02_Everyday	erklären	Präsens	1	{{c1::Erklärst::erklären}} du die Aufgabe?	Erklärst du die Aufgabe?	
 erklären:Präsens:2	02_Everyday	erklären	Präsens	2	Er {{c1::erklärt::erklären}} die Aufgabe.	Er erklärt die Aufgabe.	
 erklären:Perfekt:0	02_Everyday	erklären	Perfekt	0	Ich {{c1::habe::Hilfsverb}} die Aufgabe {{c1::erklärt::erklären}}.	Ich habe die Aufgabe erklärt.	
 erklären:Perfekt:2	02_Everyday	erklären	Perfekt	2	Er {{c1::hat::Hilfsverb}} die Aufgabe {{c1::erklärt::erklären}}.	Er hat die Aufgabe erklärt.	
-erklären:Infinitiv:modal	02_Everyday	erklären	Infinitiv	modal	Ich möchte die Aufgabe {{c1::erklären::Infinitiv}}.	Ich möchte die Aufgabe erklären.	
+erklären:Infinitiv:modal	02_Everyday	erklären	Infinitiv	modal	Ich möchte die Aufgabe {{c1::erklären::to explain}}.	Ich möchte die Aufgabe erklären.	
 besuchen:Präsens:0	02_Everyday	besuchen	Präsens	0	Ich {{c1::besuche::besuchen}} einen Freund.	Ich besuche einen Freund.	
 besuchen:Präsens:1	02_Everyday	besuchen	Präsens	1	{{c1::Besuchst::besuchen}} du einen Freund?	Besuchst du einen Freund?	
 besuchen:Präsens:2	02_Everyday	besuchen	Präsens	2	Er {{c1::besucht::besuchen}} einen Freund.	Er besucht einen Freund.	
 besuchen:Perfekt:0	02_Everyday	besuchen	Perfekt	0	Ich {{c1::habe::Hilfsverb}} einen Freund {{c1::besucht::besuchen}}.	Ich habe einen Freund besucht.	
 besuchen:Perfekt:2	02_Everyday	besuchen	Perfekt	2	Er {{c1::hat::Hilfsverb}} einen Freund {{c1::besucht::besuchen}}.	Er hat einen Freund besucht.	
-besuchen:Infinitiv:modal	02_Everyday	besuchen	Infinitiv	modal	Ich möchte einen Freund {{c1::besuchen::Infinitiv}}.	Ich möchte einen Freund besuchen.	
+besuchen:Infinitiv:modal	02_Everyday	besuchen	Infinitiv	modal	Ich möchte einen Freund {{c1::besuchen::to visit}}.	Ich möchte einen Freund besuchen.	
 öffnen:Präsens:0	02_Everyday	öffnen	Präsens	0	Ich {{c1::öffne::öffnen}} das Fenster.	Ich öffne das Fenster.	
 öffnen:Präsens:1	02_Everyday	öffnen	Präsens	1	{{c1::Öffnest::öffnen}} du das Fenster?	Öffnest du das Fenster?	
 öffnen:Präsens:2	02_Everyday	öffnen	Präsens	2	Er {{c1::öffnet::öffnen}} das Fenster.	Er öffnet das Fenster.	
 öffnen:Perfekt:0	02_Everyday	öffnen	Perfekt	0	Ich {{c1::habe::Hilfsverb}} das Fenster {{c1::geöffnet::öffnen}}.	Ich habe das Fenster geöffnet.	
 öffnen:Perfekt:2	02_Everyday	öffnen	Perfekt	2	Er {{c1::hat::Hilfsverb}} das Fenster {{c1::geöffnet::öffnen}}.	Er hat das Fenster geöffnet.	
 öffnen:Imperativ:0	02_Everyday	öffnen	Imperativ	0	{{c1::Öffne::öffnen (du)}} bitte das Fenster!	Öffne bitte das Fenster!	
-öffnen:Infinitiv:modal	02_Everyday	öffnen	Infinitiv	modal	Ich möchte das Fenster {{c1::öffnen::Infinitiv}}.	Ich möchte das Fenster öffnen.	
+öffnen:Infinitiv:modal	02_Everyday	öffnen	Infinitiv	modal	Ich möchte das Fenster {{c1::öffnen::to open}}.	Ich möchte das Fenster öffnen.	
 reisen:Präsens:0	02_Everyday	reisen	Präsens	0	Ich {{c1::reise::reisen}} nach Italien.	Ich reise nach Italien.	
 reisen:Präsens:1	02_Everyday	reisen	Präsens	1	{{c1::Reist::reisen}} du nach Italien?	Reist du nach Italien?	
 reisen:Präsens:2	02_Everyday	reisen	Präsens	2	Er {{c1::reist::reisen}} nach Italien.	Er reist nach Italien.	
 reisen:Perfekt:0	02_Everyday	reisen	Perfekt	0	Ich {{c1::bin::Hilfsverb}} nach Italien {{c1::gereist::reisen}}.	Ich bin nach Italien gereist.	
 reisen:Perfekt:2	02_Everyday	reisen	Perfekt	2	Er {{c1::ist::Hilfsverb}} nach Italien {{c1::gereist::reisen}}.	Er ist nach Italien gereist.	
-reisen:Infinitiv:modal	02_Everyday	reisen	Infinitiv	modal	Ich möchte nach Italien {{c1::reisen::Infinitiv}}.	Ich möchte nach Italien reisen.	
+reisen:Infinitiv:modal	02_Everyday	reisen	Infinitiv	modal	Ich möchte nach Italien {{c1::reisen::to travel}}.	Ich möchte nach Italien reisen.	
 empfehlen:Präsens:0	02_Everyday	empfehlen	Präsens	0	Ich {{c1::empfehle::empfehlen}} dieses Restaurant.	Ich empfehle dieses Restaurant.	
 empfehlen:Präsens:1	02_Everyday	empfehlen	Präsens	1	{{c1::Empfiehlst::empfehlen}} du dieses Restaurant?	Empfiehlst du dieses Restaurant?	
 empfehlen:Präsens:2	02_Everyday	empfehlen	Präsens	2	Er {{c1::empfiehlt::empfehlen}} dieses Restaurant.	Er empfiehlt dieses Restaurant.	
 empfehlen:Perfekt:0	02_Everyday	empfehlen	Perfekt	0	Ich {{c1::habe::Hilfsverb}} dieses Restaurant {{c1::empfohlen::empfehlen}}.	Ich habe dieses Restaurant empfohlen.	
 empfehlen:Perfekt:2	02_Everyday	empfehlen	Perfekt	2	Er {{c1::hat::Hilfsverb}} dieses Restaurant {{c1::empfohlen::empfehlen}}.	Er hat dieses Restaurant empfohlen.	
-empfehlen:Infinitiv:modal	02_Everyday	empfehlen	Infinitiv	modal	Ich möchte dieses Restaurant {{c1::empfehlen::Infinitiv}}.	Ich möchte dieses Restaurant empfehlen.	
+empfehlen:Infinitiv:modal	02_Everyday	empfehlen	Infinitiv	modal	Ich möchte dieses Restaurant {{c1::empfehlen::to recommend}}.	Ich möchte dieses Restaurant empfehlen.	
 beginnen:Präsens:0	02_Everyday	beginnen	Präsens	0	Ich {{c1::beginne::beginnen}} mit der Arbeit.	Ich beginne mit der Arbeit.	
 beginnen:Präsens:1	02_Everyday	beginnen	Präsens	1	{{c1::Beginnst::beginnen}} du mit der Arbeit?	Beginnst du mit der Arbeit?	
 beginnen:Präsens:2	02_Everyday	beginnen	Präsens	2	Er {{c1::beginnt::beginnen}} mit der Arbeit.	Er beginnt mit der Arbeit.	
 beginnen:Perfekt:0	02_Everyday	beginnen	Perfekt	0	Ich {{c1::habe::Hilfsverb}} mit der Arbeit {{c1::begonnen::beginnen}}.	Ich habe mit der Arbeit begonnen.	
 beginnen:Perfekt:2	02_Everyday	beginnen	Perfekt	2	Er {{c1::hat::Hilfsverb}} mit der Arbeit {{c1::begonnen::beginnen}}.	Er hat mit der Arbeit begonnen.	
-beginnen:Infinitiv:modal	02_Everyday	beginnen	Infinitiv	modal	Ich möchte mit der Arbeit {{c1::beginnen::Infinitiv}}.	Ich möchte mit der Arbeit beginnen.	
+beginnen:Infinitiv:modal	02_Everyday	beginnen	Infinitiv	modal	Ich möchte mit der Arbeit {{c1::beginnen::to begin}}.	Ich möchte mit der Arbeit beginnen.	
 bitten:Präsens:0	02_Everyday	bitten	Präsens	0	Ich {{c1::bitte::bitten}} um Hilfe.	Ich bitte um Hilfe.	
 bitten:Präsens:1	02_Everyday	bitten	Präsens	1	{{c1::Bittest::bitten}} du um Hilfe?	Bittest du um Hilfe?	
 bitten:Präsens:2	02_Everyday	bitten	Präsens	2	Er {{c1::bittet::bitten}} um Hilfe.	Er bittet um Hilfe.	
 bitten:Perfekt:0	02_Everyday	bitten	Perfekt	0	Ich {{c1::habe::Hilfsverb}} um Hilfe {{c1::gebeten::bitten}}.	Ich habe um Hilfe gebeten.	
 bitten:Perfekt:2	02_Everyday	bitten	Perfekt	2	Er {{c1::hat::Hilfsverb}} um Hilfe {{c1::gebeten::bitten}}.	Er hat um Hilfe gebeten.	
-bitten:Infinitiv:modal	02_Everyday	bitten	Infinitiv	modal	Ich möchte um Hilfe {{c1::bitten::Infinitiv}}.	Ich möchte um Hilfe bitten.	
+bitten:Infinitiv:modal	02_Everyday	bitten	Infinitiv	modal	Ich möchte um Hilfe {{c1::bitten::to ask for}}.	Ich möchte um Hilfe bitten.	
 fallen:Präsens:2	02_Everyday	fallen	Präsens	2	Das Glas {{c1::fällt::fallen}} auf den Boden.	Das Glas fällt auf den Boden.	
 fallen:Perfekt:2	02_Everyday	fallen	Perfekt	2	Das Glas {{c1::ist::Hilfsverb}} auf den Boden {{c1::gefallen::fallen}}.	Das Glas ist auf den Boden gefallen.	
 fliegen:Präsens:0	02_Everyday	fliegen	Präsens	0	Ich {{c1::fliege::fliegen}} nach Berlin.	Ich fliege nach Berlin.	
@@ -946,7 +946,7 @@ fliegen:Präsens:1	02_Everyday	fliegen	Präsens	1	{{c1::Fliegst::fliegen}} du na
 fliegen:Präsens:2	02_Everyday	fliegen	Präsens	2	Er {{c1::fliegt::fliegen}} nach Berlin.	Er fliegt nach Berlin.	
 fliegen:Perfekt:0	02_Everyday	fliegen	Perfekt	0	Ich {{c1::bin::Hilfsverb}} nach Berlin {{c1::geflogen::fliegen}}.	Ich bin nach Berlin geflogen.	
 fliegen:Perfekt:2	02_Everyday	fliegen	Perfekt	2	Er {{c1::ist::Hilfsverb}} nach Berlin {{c1::geflogen::fliegen}}.	Er ist nach Berlin geflogen.	
-fliegen:Infinitiv:modal	02_Everyday	fliegen	Infinitiv	modal	Ich möchte nach Berlin {{c1::fliegen::Infinitiv}}.	Ich möchte nach Berlin fliegen.	
+fliegen:Infinitiv:modal	02_Everyday	fliegen	Infinitiv	modal	Ich möchte nach Berlin {{c1::fliegen::to fly}}.	Ich möchte nach Berlin fliegen.	
 frieren:Präsens:0	02_Everyday	frieren	Präsens	0	Ich {{c1::friere::frieren}} draußen.	Ich friere draußen.	
 frieren:Präsens:1	02_Everyday	frieren	Präsens	1	{{c1::Frierst::frieren}} du draußen?	Frierst du draußen?	
 frieren:Präsens:2	02_Everyday	frieren	Präsens	2	Er {{c1::friert::frieren}} draußen.	Er friert draußen.	
@@ -955,35 +955,35 @@ frieren:Perfekt:2	02_Everyday	frieren	Perfekt	2	Er {{c1::hat::Hilfsverb}} drauß
 schwimmen:Präsens:0	02_Everyday	schwimmen	Präsens	0	Ich {{c1::schwimme::schwimmen}} im See.	Ich schwimme im See.	
 schwimmen:Präsens:1	02_Everyday	schwimmen	Präsens	1	{{c1::Schwimmst::schwimmen}} du im See?	Schwimmst du im See?	
 schwimmen:Präsens:2	02_Everyday	schwimmen	Präsens	2	Er {{c1::schwimmt::schwimmen}} im See.	Er schwimmt im See.	
-schwimmen:Perfekt:0	02_Everyday	schwimmen	Perfekt	0	Ich {{c1::bin::Hilfsverb}} im See {{c1::geschwommen::schwimmen}}.	Ich bin im See geschwommen.	
-schwimmen:Perfekt:2	02_Everyday	schwimmen	Perfekt	2	Er {{c1::ist::Hilfsverb}} im See {{c1::geschwommen::schwimmen}}.	Er ist im See geschwommen.	
-schwimmen:Infinitiv:modal	02_Everyday	schwimmen	Infinitiv	modal	Ich möchte im See {{c1::schwimmen::Infinitiv}}.	Ich möchte im See schwimmen.	
+schwimmen:Perfekt:0	02_Everyday	schwimmen	Perfekt	0	Ich {{c1::bin::Hilfsverb}} bis ans andere Ufer {{c1::geschwommen::schwimmen}}.	Ich bin bis ans andere Ufer geschwommen.	
+schwimmen:Perfekt:2	02_Everyday	schwimmen	Perfekt	2	Er {{c1::ist::Hilfsverb}} bis ans andere Ufer {{c1::geschwommen::schwimmen}}.	Er ist bis ans andere Ufer geschwommen.	
+schwimmen:Infinitiv:modal	02_Everyday	schwimmen	Infinitiv	modal	Ich möchte im See {{c1::schwimmen::to swim}}.	Ich möchte im See schwimmen.	
 waschen:Präsens:0	02_Everyday	waschen	Präsens	0	Ich {{c1::wasche::waschen}} das Auto.	Ich wasche das Auto.	
 waschen:Präsens:1	02_Everyday	waschen	Präsens	1	{{c1::Wäschst::waschen}} du das Auto?	Wäschst du das Auto?	
 waschen:Präsens:2	02_Everyday	waschen	Präsens	2	Er {{c1::wäscht::waschen}} das Auto.	Er wäscht das Auto.	
 waschen:Perfekt:0	02_Everyday	waschen	Perfekt	0	Ich {{c1::habe::Hilfsverb}} das Auto {{c1::gewaschen::waschen}}.	Ich habe das Auto gewaschen.	
 waschen:Perfekt:2	02_Everyday	waschen	Perfekt	2	Er {{c1::hat::Hilfsverb}} das Auto {{c1::gewaschen::waschen}}.	Er hat das Auto gewaschen.	
 waschen:Imperativ:0	02_Everyday	waschen	Imperativ	0	{{c1::Wasch::waschen (du)}} bitte das Auto!	Wasch bitte das Auto!	
-waschen:Infinitiv:modal	02_Everyday	waschen	Infinitiv	modal	Ich möchte das Auto {{c1::waschen::Infinitiv}}.	Ich möchte das Auto waschen.	
+waschen:Infinitiv:modal	02_Everyday	waschen	Infinitiv	modal	Ich möchte das Auto {{c1::waschen::to wash}}.	Ich möchte das Auto waschen.	
 rufen:Präsens:0	02_Everyday	rufen	Präsens	0	Ich {{c1::rufe::rufen}} nach Hilfe.	Ich rufe nach Hilfe.	
 rufen:Präsens:1	02_Everyday	rufen	Präsens	1	{{c1::Rufst::rufen}} du nach Hilfe?	Rufst du nach Hilfe?	
 rufen:Präsens:2	02_Everyday	rufen	Präsens	2	Er {{c1::ruft::rufen}} nach Hilfe.	Er ruft nach Hilfe.	
 rufen:Perfekt:0	02_Everyday	rufen	Perfekt	0	Ich {{c1::habe::Hilfsverb}} nach Hilfe {{c1::gerufen::rufen}}.	Ich habe nach Hilfe gerufen.	
 rufen:Perfekt:2	02_Everyday	rufen	Perfekt	2	Er {{c1::hat::Hilfsverb}} nach Hilfe {{c1::gerufen::rufen}}.	Er hat nach Hilfe gerufen.	
-rufen:Infinitiv:modal	02_Everyday	rufen	Infinitiv	modal	Ich möchte nach Hilfe {{c1::rufen::Infinitiv}}.	Ich möchte nach Hilfe rufen.	
+rufen:Infinitiv:modal	02_Everyday	rufen	Infinitiv	modal	Im Notfall musst du laut um Hilfe {{c1::rufen::to call out}}.	Im Notfall musst du laut um Hilfe rufen.	
 schneiden:Präsens:0	02_Everyday	schneiden	Präsens	0	Ich {{c1::schneide::schneiden}} das Brot.	Ich schneide das Brot.	
 schneiden:Präsens:1	02_Everyday	schneiden	Präsens	1	{{c1::Schneidest::schneiden}} du das Brot?	Schneidest du das Brot?	
 schneiden:Präsens:2	02_Everyday	schneiden	Präsens	2	Er {{c1::schneidet::schneiden}} das Brot.	Er schneidet das Brot.	
 schneiden:Perfekt:0	02_Everyday	schneiden	Perfekt	0	Ich {{c1::habe::Hilfsverb}} das Brot {{c1::geschnitten::schneiden}}.	Ich habe das Brot geschnitten.	
 schneiden:Perfekt:2	02_Everyday	schneiden	Perfekt	2	Er {{c1::hat::Hilfsverb}} das Brot {{c1::geschnitten::schneiden}}.	Er hat das Brot geschnitten.	
 schneiden:Imperativ:0	02_Everyday	schneiden	Imperativ	0	{{c1::Schneid::schneiden (du)}} das Brot bitte in Scheiben!	Schneid das Brot bitte in Scheiben!	
-schneiden:Infinitiv:modal	02_Everyday	schneiden	Infinitiv	modal	Ich möchte das Brot {{c1::schneiden::Infinitiv}}.	Ich möchte das Brot schneiden.	
+schneiden:Infinitiv:modal	02_Everyday	schneiden	Infinitiv	modal	Kannst du bitte das Brot {{c1::schneiden::to cut}}?	Kannst du bitte das Brot schneiden?	
 streiten:Präsens:0	02_Everyday	streiten	Präsens	0	Ich {{c1::streite::streiten}} über Geld.	Ich streite über Geld.	
 streiten:Präsens:1	02_Everyday	streiten	Präsens	1	{{c1::Streitest::streiten}} du über Geld?	Streitest du über Geld?	
 streiten:Präsens:2	02_Everyday	streiten	Präsens	2	Er {{c1::streitet::streiten}} über Geld.	Er streitet über Geld.	
 streiten:Perfekt:0	02_Everyday	streiten	Perfekt	0	Ich {{c1::habe::Hilfsverb}} über Geld {{c1::gestritten::streiten}}.	Ich habe über Geld gestritten.	
 streiten:Perfekt:2	02_Everyday	streiten	Perfekt	2	Er {{c1::hat::Hilfsverb}} über Geld {{c1::gestritten::streiten}}.	Er hat über Geld gestritten.	
-streiten:Infinitiv:modal	02_Everyday	streiten	Infinitiv	modal	Ich möchte über Geld {{c1::streiten::Infinitiv}}.	Ich möchte über Geld streiten.	
+streiten:Infinitiv:modal	02_Everyday	streiten	Infinitiv	modal	Wir müssen nicht darüber {{c1::streiten::to argue}}.	Wir müssen nicht darüber streiten.	
 riechen:Präsens:2	02_Everyday	riechen	Präsens	2	Die Küche {{c1::riecht::riechen}} nach Kaffee.	Die Küche riecht nach Kaffee.	
 riechen:Perfekt:2	02_Everyday	riechen	Perfekt	2	Die Küche {{c1::hat::Hilfsverb}} nach Kaffee {{c1::gerochen::riechen}}.	Die Küche hat nach Kaffee gerochen.	
 leihen:Präsens:0	02_Everyday	leihen	Präsens	0	Ich {{c1::leihe::leihen}} einem Freund ein Buch.	Ich leihe einem Freund ein Buch.	
